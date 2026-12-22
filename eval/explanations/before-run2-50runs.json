@@ -1,0 +1,850 @@
+[
+ {
+  "scenario": "stat_midterm_later",
+  "run": 0,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Since your STAT exam moved to Fri Dec 11, the study blocks for that exam shifted by 2 days starting on Sun Dec 6.",
+  "final_text": "Since your STAT exam moved to Fri Dec 11, the study blocks for that exam shifted by 2 days starting on Sun Dec 6.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_midterm_later",
+  "run": 1,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT exam moved to Fri Dec 11, shifting your 3 study blocks by 2 days so you have 6 hours of prep time.",
+  "final_text": "Your STAT exam moved to Fri Dec 11, shifting your 3 study blocks by 2 days so you have 6 hours of prep time.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_midterm_later",
+  "run": 2,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT exam study plan has been updated because the exam moved to Fri Dec 11. Study blocks for the exam now begin on Sun Dec 6.",
+  "final_text": "Your STAT exam study plan has been updated because the exam moved to Fri Dec 11. Study blocks for the exam now begin on Sun Dec 6.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_midterm_later",
+  "run": 3,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT exam was moved to Fri Dec 11, and 3 study blocks were shifted by 2 days to fit the new date.",
+  "final_text": "Your STAT exam was moved to Fri Dec 11, and 3 study blocks were shifted by 2 days to fit the new date.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_midterm_later",
+  "run": 4,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT exam study plan has shifted to match the new due date on Fri Dec 11, moving your study blocks forward by 2 days.",
+  "final_text": "Your STAT exam study plan has shifted to match the new due date on Fri Dec 11, moving your study blocks forward by 2 days.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_midterm_later",
+  "run": 5,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT exam shifted to Fri Dec 11, moving your study sessions forward by 2 days.",
+  "final_text": "Your STAT exam shifted to Fri Dec 11, moving your study sessions forward by 2 days.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_midterm_later",
+  "run": 6,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT exam for Midterm 2 shifted to Fri Dec 11 because its date changed. The study plan now places the study blocks 2 days later, starting on Sun Dec 6.",
+  "final_text": "Your STAT exam for Midterm 2 shifted to Fri Dec 11 because its date changed. The study plan now places the study blocks 2 days later, starting on Sun Dec 6.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_midterm_later",
+  "run": 7,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT exam shifted to Fri Dec 11, and your study plan moved 3 blocks by 2 days to fit the new date.",
+  "final_text": "Your STAT exam shifted to Fri Dec 11, and your study plan moved 3 blocks by 2 days to fit the new date.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_midterm_later",
+  "run": 8,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT exam was moved to Fri Dec 11, shifting your 3 study blocks forward by 2 days. The 6.0 planned study hours remain unchanged.",
+  "final_text": "Your STAT exam was moved to Fri Dec 11, shifting your 3 study blocks forward by 2 days. The 6.0 planned study hours remain unchanged.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_midterm_later",
+  "run": 9,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT exam study plan has shifted to accommodate the new due date on Fri Dec 11. The 6.0 planned study hours for that exam now start on Sun Dec 6 instead of Fri Dec 4.",
+  "final_text": "Your STAT exam study plan has shifted to accommodate the new due date on Fri Dec 11. The 6.0 planned study hours for that exam now start on Sun Dec 6 instead of Fri Dec 4.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 0,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT final study plan has been shifted forward by 2 days to accommodate the new schedule, with all 4 study blocks moved accordingly. The final is now on Fri Dec 18.",
+  "final_text": "Your STAT final study plan has been shifted forward by 2 days to accommodate the new schedule, with all 4 study blocks moved accordingly. The final is now on Fri Dec 18.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 1,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT final study plan has been updated because the final exam moved to Fri Dec 18. The scheduler shifted 4 study blocks by 2 days to fit the new date.",
+  "final_text": "Your STAT final study plan has been updated because the final exam moved to Fri Dec 18. The scheduler shifted 4 study blocks by 2 days to fit the new date.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 2,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT final was shifted to Fri Dec 18, and your study plan was updated to move 4 blocks for it.",
+  "final_text": "Your STAT final was shifted to Fri Dec 18, and your study plan was updated to move 4 blocks for it.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 3,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT final exam moved to Fri Dec 18, so your study sessions for it shifted by 2 days.",
+  "final_text": "Your STAT final exam moved to Fri Dec 18, so your study sessions for it shifted by 2 days.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 4,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT final exam moved to Thu Dec 17, and your study sessions for it shifted by 2 days to fit the new date.",
+  "final_text": "Your STAT final exam moved to Thu Dec 17, and your study sessions for it shifted by 2 days to fit the new date.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 5,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT final was shifted to Fri Dec 18, and 4 study blocks were moved 2 days later.",
+  "final_text": "Your STAT final was shifted to Fri Dec 18, and 4 study blocks were moved 2 days later.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 6,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT final exam moved to Thu Dec 18, so your study plan has been rebalanced with 25 study hours across 13 blocks.",
+  "final_text": "Your STAT final exam moved to Thu Dec 18, so your study plan has been rebalanced with 25 study hours across 13 blocks.",
+  "counts": {
+   "changed": 7,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 7,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "basic",
+  "numbers_checked": false,
+  "text": null,
+  "final_text": "Your STAT final study blocks shifted by 2 days to fit its new date on Fri Dec 18, moving the first study session to Thu Dec 10.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 8,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT final exam moved to Fri Dec 18, so your study plan shifted 4 blocks to fit the new date.",
+  "final_text": "Your STAT final exam moved to Fri Dec 18, so your study plan shifted 4 blocks to fit the new date.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 9,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT final exam moved to Fri Dec 18, so the schedule adjusted 4 study blocks by 2 days.",
+  "final_text": "Your STAT final exam moved to Fri Dec 18, so the schedule adjusted 4 study blocks by 2 days.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 0,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your study plan has been updated to remove 2 study blocks following the cancellation of your quiz in ECON, leaving a total of 22 study hours.",
+  "final_text": "Your study plan has been updated to remove 2 study blocks following the cancellation of your quiz in ECON, leaving a total of 22 study hours.",
+  "counts": {
+   "changed": 2,
+   "total": 11
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 1,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your quiz for ECON was cancelled, so 2 blocks were removed from your schedule. Your total study time is now 22 hours.",
+  "final_text": "Your quiz for ECON was cancelled, so 2 blocks were removed from your schedule. Your total study time is now 22 hours.",
+  "counts": {
+   "changed": 2,
+   "total": 11
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 2,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your study plan has been updated because a quiz was cancelled, removing 2 study blocks for a total of 22 study hours.",
+  "final_text": "Your study plan has been updated because a quiz was cancelled, removing 2 study blocks for a total of 22 study hours.",
+  "counts": {
+   "changed": 2,
+   "total": 11
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 3,
+  "n_cards": 1,
+  "kinds": [
+   "question/open"
+  ],
+  "state": null,
+  "numbers_checked": null,
+  "text": null,
+  "final_text": null,
+  "counts": null,
+  "readable": null
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 4,
+  "n_cards": 1,
+  "kinds": [
+   "question/open"
+  ],
+  "state": null,
+  "numbers_checked": null,
+  "text": null,
+  "final_text": null,
+  "counts": null,
+  "readable": null
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 5,
+  "n_cards": 1,
+  "kinds": [
+   "question/open"
+  ],
+  "state": null,
+  "numbers_checked": null,
+  "text": null,
+  "final_text": null,
+  "counts": null,
+  "readable": null
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 6,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Since quiz 8 for STAT is cancelled, 2 study blocks were removed and your study hours changed to 22.0.",
+  "final_text": "Since quiz 8 for STAT is cancelled, 2 study blocks were removed and your study hours changed to 22.0.",
+  "counts": {
+   "changed": 2,
+   "total": 11
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 7,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Since your quiz is cancelled, 2 study hours were removed, leaving 22 study hours in your plan.",
+  "final_text": "Since your quiz is cancelled, 2 study hours were removed, leaving 22 study hours in your plan.",
+  "counts": {
+   "changed": 2,
+   "total": 11
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 8,
+  "n_cards": 1,
+  "kinds": [
+   "question/open"
+  ],
+  "state": null,
+  "numbers_checked": null,
+  "text": null,
+  "final_text": null,
+  "counts": null,
+  "readable": null
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 9,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your study plan has been updated because a quiz was cancelled, removing 2 study blocks for a total of 22 study hours.",
+  "final_text": "Your study plan has been updated because a quiz was cancelled, removing 2 study blocks for a total of 22 study hours.",
+  "counts": {
+   "changed": 2,
+   "total": 11
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 0,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your study plan for STAT shifted forward by 2 days, moving the midterm exam preparation to start on Sun Dec 6 and the final exam study sessions to start on Thu Dec 10.",
+  "final_text": "Your study plan for STAT shifted forward by 2 days, moving the midterm exam preparation to start on Sun Dec 6 and the final exam study sessions to start on Thu Dec 10.",
+  "counts": {
+   "changed": 7,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 1,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your study plan has been updated with a minimal change strategy to accommodate your schedule adjustments. STAT exam and final sessions have been shifted to start on Fri Dec 6 and Thu Dec 10.",
+  "final_text": "Your study plan has been updated with a minimal change strategy to accommodate your schedule adjustments. STAT exam and final sessions have been shifted to start on Fri Dec 6 and Thu Dec 10.",
+  "counts": {
+   "changed": 7,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 2,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "basic",
+  "numbers_checked": false,
+  "text": null,
+  "final_text": "Your study plan for STAT has been updated with rebalance to shift study blocks for the exam and final, moving the first STAT exam blocks to Sun Dec 6.",
+  "counts": {
+   "changed": 10,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 3,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT study schedule has been updated to shift the exam preparation blocks by 2 days due to a change in the calendar, moving the exam to Fri Dec 11. Your total planned study hours remain at 25.0 hours.",
+  "final_text": "Your STAT study schedule has been updated to shift the exam preparation blocks by 2 days due to a change in the calendar, moving the exam to Fri Dec 11. Your total planned study hours remain at 25.0 hours.",
+  "counts": {
+   "changed": 7,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 4,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "For STAT, the exam study blocks shifted by 2 days to start on Sun Dec 6, moving the due date to Fri Dec 11.",
+  "final_text": "For STAT, the exam study blocks shifted by 2 days to start on Sun Dec 6, moving the due date to Fri Dec 11.",
+  "counts": {
+   "changed": 7,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 5,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT midterm and final dates shifted by 2 days, moving your STAT exam prep to start on Sun Dec 6 and your final prep to start on Thu Dec 10. Your study schedule has been updated with 25 study hours across 13 blocks.",
+  "final_text": "Your STAT midterm and final dates shifted by 2 days, moving your STAT exam prep to start on Sun Dec 6 and your final prep to start on Thu Dec 10. Your study schedule has been updated with 25 study hours across 13 blocks.",
+  "counts": {
+   "changed": 7,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 6,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT study plan shifted forward by 2 days, moving your 3 exam study blocks to start on Sun Dec 6 and your 4 final exam study blocks to start on Thu Dec 10.",
+  "final_text": "Your STAT study plan shifted forward by 2 days, moving your 3 exam study blocks to start on Sun Dec 6 and your 4 final exam study blocks to start on Thu Dec 10.",
+  "counts": {
+   "changed": 7,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 7,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT exam study plan has been rebalanced, shifting 3 blocks by 2 days starting Sun Dec 6. Your study hours remain at 25.0 hours total.",
+  "final_text": "Your STAT exam study plan has been rebalanced, shifting 3 blocks by 2 days starting Sun Dec 6. Your study hours remain at 25.0 hours total.",
+  "counts": {
+   "changed": 10,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 8,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your study plan has been rebalanced across 25.0 planned study hours for STAT and ECON. The STAT exam study blocks now begin on Sun Dec 6 and Wed Dec 10.",
+  "final_text": "Your study plan has been rebalanced across 25.0 planned study hours for STAT and ECON. The STAT exam study blocks now begin on Sun Dec 6 and Wed Dec 10.",
+  "counts": {
+   "changed": 10,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 9,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT exam prep for Midterm 2 moved to start on Sun Dec 6, and your Final Exam prep shifted to start on Thu Dec 10.",
+  "final_text": "Your STAT exam prep for Midterm 2 moved to start on Sun Dec 6, and your Final Exam prep shifted to start on Thu Dec 10.",
+  "counts": {
+   "changed": 10,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 0,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your ECON quiz moved to Fri Dec 4, shifting 2 study blocks by 0 days. Your total planned study hours remain 25.0.",
+  "final_text": "Your ECON quiz moved to Fri Dec 4, shifting 2 study blocks by 0 days. Your total planned study hours remain 25.0.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 1,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your ECON quiz shifted to Fri Dec 4, and your study plan was updated with 2 study blocks moved to fit the new date.",
+  "final_text": "Your ECON quiz shifted to Fri Dec 4, and your study plan was updated with 2 study blocks moved to fit the new date.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 2,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your ECON quiz moved to Fri Dec 4, so Runway adjusted 2 study blocks for it.",
+  "final_text": "Your ECON quiz moved to Fri Dec 4, so Runway adjusted 2 study blocks for it.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 3,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your plan has been updated to reflect the new due date for the ECON quiz on Fri Dec 4. Two study blocks were adjusted for this change.",
+  "final_text": "Your plan has been updated to reflect the new due date for the ECON quiz on Fri Dec 4. Two study blocks were adjusted for this change.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 4,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your ECON quiz moved to Fri Dec 4, shifting 2 study blocks while keeping your 25 total study hours unchanged.",
+  "final_text": "Your ECON quiz moved to Fri Dec 4, shifting 2 study blocks while keeping your 25 total study hours unchanged.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 5,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your ECON quiz moved to Fri Dec 4, and your plan updated 2 study blocks for it.",
+  "final_text": "Your ECON quiz moved to Fri Dec 4, and your plan updated 2 study blocks for it.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 6,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your ECON quiz has moved to Fri Dec 4, and your study plan has shifted 2 study blocks to accommodate the new due date.",
+  "final_text": "Your ECON quiz has moved to Fri Dec 4, and your study plan has shifted 2 study blocks to accommodate the new due date.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 7,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your ECON quiz moved to Fri Dec 4, and Runway shifted 2 study blocks for it without changing your total planned study hours of 25.0.",
+  "final_text": "Your ECON quiz moved to Fri Dec 4, and Runway shifted 2 study blocks for it without changing your total planned study hours of 25.0.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 8,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your ECON quiz changed to Fri Dec 4. Runway updated your study plan to adjust the quiz sessions accordingly.",
+  "final_text": "Your ECON quiz changed to Fri Dec 4. Runway updated your study plan to adjust the quiz sessions accordingly.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 9,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your ECON quiz shifted to Fri Dec 4, and Runway updated your study schedule by moving 2 blocks to accommodate the new due date.",
+  "final_text": "Your ECON quiz shifted to Fri Dec 4, and Runway updated your study schedule by moving 2 blocks to accommodate the new due date.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ }
+]

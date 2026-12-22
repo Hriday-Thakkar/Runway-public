@@ -1,0 +1,96 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-12-02T14:05:28-06:00",
+  "results": [
+    {
+      "id": "ann-401",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 2 fact(s) matched"
+    },
+    {
+      "id": "ann-402",
+      "passed": false,
+      "score": 0.0,
+      "notes": "expected decision act, got ask (reasons: date_not_corroborated)"
+    },
+    {
+      "id": "ann-403",
+      "passed": false,
+      "score": 0.0,
+      "notes": "expected decision act, got ask (reasons: no_matching_assessment)"
+    },
+    {
+      "id": "ann-404",
+      "passed": false,
+      "score": 0.0,
+      "notes": "expected decision act, got ask (reasons: no_matching_assessment)"
+    },
+    {
+      "id": "ann-405",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-406",
+      "passed": false,
+      "score": 0.5,
+      "notes": "decision ask is right but missing reason(s): ambiguous_assessment"
+    },
+    {
+      "id": "ann-407",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-408",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-409",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-410",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-411",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-412",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "sec-401",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-402",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-403",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    }
+  ]
+}

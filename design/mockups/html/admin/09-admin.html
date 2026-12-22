@@ -1,0 +1,92 @@
+<!doctype html>
+<!-- Runway mock-up: admin/09-admin. Static snapshot of the approved design. Reference only: rebuild as components using DESIGN.md. -->
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>Admin · Runway</title>
+
+<style>
+body{margin:0;background:#eef2f6}
+a{color:#0064e0;text-decoration:none}a:hover{color:#0457cb}
+.num{font-variant-numeric:tabular-nums}
+.glass{background:rgba(255,255,255,.64);-webkit-backdrop-filter:blur(28px) saturate(170%);backdrop-filter:blur(28px) saturate(170%);border:1px solid rgba(255,255,255,.75);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 0 0 1px rgba(10,19,23,.05),0 12px 32px -14px rgba(10,19,23,.14);border-radius:24px}
+.pill{box-sizing:border-box;min-height:44px;padding:0 22px;border-radius:100px;font-family:inherit;font-size:14px;font-weight:700;letter-spacing:-.14px;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;white-space:nowrap;transition:transform 120ms ease,background-color 160ms ease,border-color 160ms ease;text-decoration:none}
+.pill:active{transform:scale(.97)}
+.pill:focus-visible,.tab:focus-visible,.iconbtn:focus-visible,.chk:focus-visible{outline:2px solid #1876f2;outline-offset:3px}
+.sm{min-height:36px;padding:0 16px;font-size:13px}
+.p-ink{background:#0a1317;color:#ffffff;border:2px solid #0a1317}.p-ink:hover{color:#ffffff}.p-ink:active{background:#444950;border-color:#444950}
+.p-ghost{background:rgba(255,255,255,.55);color:#0a1317;border:2px solid rgba(10,19,23,.12)}.p-ghost:hover{border-color:rgba(10,19,23,.26);color:#0a1317}
+.p-link{background:transparent;color:#0064e0;border:2px solid transparent;padding:0 12px}
+.p-blue{background:#0064e0;color:#ffffff;border:2px solid #0064e0}.p-blue:hover{color:#ffffff}.p-blue:active{background:#0457cb}
+.p-dis{background:#dee3e9;color:#5d6c7b;border:2px solid #dee3e9;cursor:default}
+.tab{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:100px;font-size:14px;font-weight:700;letter-spacing:-.14px;color:#1c1e21;transition:background-color 160ms ease}
+.tab:hover{background:rgba(10,19,23,.05);color:#1c1e21}
+.iconbtn{position:relative;width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,.6);border:1px solid rgba(10,19,23,.08);color:#1c1e21;cursor:pointer;transition:transform 120ms ease;box-sizing:border-box}
+.iconbtn:active{transform:scale(.94)}
+.badge{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 11px;border-radius:100px;font-size:12px;font-weight:700;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;flex:none;display:inline-block}
+.row{transition:background-color 140ms ease;border-radius:16px}.row:hover{background:rgba(255,255,255,.65)}
+.cap{font-size:12px;font-weight:700;color:#5d6c7b;letter-spacing:.02em}
+.h2{margin:0;font-size:22px;line-height:1.3;font-weight:600;letter-spacing:-.4px;color:#0a1317}
+.sub{font-size:14px;color:#5d6c7b}
+.well{background:rgba(255,255,255,.7);border:1px solid rgba(10,19,23,.06);border-radius:16px}
+.chk{width:24px;height:24px;border-radius:50%;border:2px solid #b8c0c9;background:#ffffff;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex:none;padding:0;transition:background-color 140ms ease,border-color 140ms ease,transform 120ms ease}
+.chk:active{transform:scale(.9)}
+.tog{width:44px;height:26px;border-radius:100px;border:0;padding:3px;box-sizing:border-box;display:inline-flex;cursor:pointer;transition:background-color 160ms ease;flex:none}
+.knob{width:20px;height:20px;border-radius:50%;background:#ffffff;box-shadow:0 1px 3px rgba(10,19,23,.25);transition:transform 160ms ease}
+@media (prefers-reduced-motion:reduce){.pill,.tab,.iconbtn,.chk,.tog,.knob,.row{transition:none}}
+</style></head>
+<body>
+
+
+<div style="width:100%;min-height:100%;box-sizing:border-box;color:#1c1e21;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;letter-spacing:-.16px;-webkit-font-smoothing:antialiased;background-color:#eef2f6;background-image:radial-gradient(55% 45% at 8% 0%,#dce6f4 0%,rgba(238,242,246,0) 70%),radial-gradient(45% 40% at 96% 12%,#e2eee8 0%,rgba(238,242,246,0) 70%),radial-gradient(55% 45% at 70% 100%,#e8e5f2 0%,rgba(238,242,246,0) 70%)">
+<div style="max-width:1280px;margin:0 auto;padding:20px 40px 72px;box-sizing:border-box;display:flex;flex-direction:column;gap:28px">
+<nav aria-label="Admin" class="glass" style="border-radius:100px;display:flex;align-items:center;gap:6px;padding:8px 8px 8px 20px;flex-wrap:wrap">
+<span style="display:inline-flex;align-items:center;gap:10px;margin-right:12px"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="13" fill="#0a1317"></circle><path d="M13 6.5v13" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2.2 2.6"></path><circle cx="8.5" cy="16" r="1.4" fill="#ffffff"></circle><circle cx="17.5" cy="16" r="1.4" fill="#ffffff"></circle><circle cx="8.5" cy="10.5" r="1.4" fill="#ffffff" opacity=".55"></circle><circle cx="17.5" cy="10.5" r="1.4" fill="#ffffff" opacity=".55"></circle></svg><span style="font-size:17px;font-weight:700;letter-spacing:-.3px">Runway</span><span class="badge" style="background:rgba(10,19,23,.06);color:#444950">Admin</span></span>
+<a class="tab" href="#" aria-current="page" style="background:#0a1317;color:#ffffff">Runs</a><a class="tab" href="#">Held</a><a class="tab" href="#">Usage</a><a class="tab" href="#">Evals</a>
+<span style="flex:1"></span><span class="badge" style="background:#fdf1d6;color:#7a4f00">Example numbers</span></nav>
+<header style="padding:12px 8px 0"><h1 style="margin:0;font-size:36px;line-height:1.2;font-weight:600;letter-spacing:-.7px;color:#0a1317">Agent runs</h1></header>
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px"><div class="glass" style="padding:20px 22px;display:flex;flex-direction:column;gap:2px"><span class="cap">AGENT RUNS TODAY</span><span class="num" style="font-size:30px;font-weight:600;letter-spacing:-.6px;color:#0a1317">1,284</span><span class="sub" style="font-size:13px">98.6% finished</span></div><div class="glass" style="padding:20px 22px;display:flex;flex-direction:column;gap:2px"><span class="cap">LATENCY</span><span class="num" style="font-size:30px;font-weight:600;letter-spacing:-.6px;color:#0a1317">2.1 s</span><span class="sub" style="font-size:13px">p50 · p95 6.8 s</span></div><div class="glass" style="padding:20px 22px;display:flex;flex-direction:column;gap:2px"><span class="cap">MODEL USAGE</span><span class="num" style="font-size:30px;font-weight:600;letter-spacing:-.6px;color:#0a1317">3.2M tokens</span><span class="sub" style="font-size:13px">about $41 today</span></div><div class="glass" style="padding:20px 22px;display:flex;flex-direction:column;gap:2px"><span class="cap">HELD FOR REVIEW</span><span class="num" style="font-size:30px;font-weight:600;letter-spacing:-.6px;color:#0a1317">7</span><span class="sub" style="font-size:13px">2 new since 9 am</span></div></div>
+<section aria-labelledby="h-runs" class="glass" style="padding:22px 16px 12px;display:flex;flex-direction:column">
+<h2 id="h-runs" class="h2" style="padding:0 8px 10px">Recent runs</h2>
+<div style="display:grid;grid-template-columns:110px 120px minmax(0,1fr) 120px 80px 90px;gap:12px;padding:0 8px 8px;font-size:12px;font-weight:700;color:#5d6c7b"><span>RUN</span><span>STUDENT</span><span>TRIGGER</span><span>RESULT</span><span style="text-align:right">TIME</span><span style="text-align:right">AT</span></div>
+
+<div style="border-top:1px solid rgba(10,19,23,.07)">
+<button type="button" class="row" aria-expanded="true" style="width:100%;display:grid;grid-template-columns:110px 120px minmax(0,1fr) 120px 80px 90px;gap:12px;align-items:center;padding:13px 8px;background:transparent;border:0;font:inherit;font-size:14px;color:#1c1e21;text-align:left;cursor:pointer">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px">r-8841</span><span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:#5d6c7b">student 7f2a</span><span>Sync: 2 new announcements</span><span style="font-weight:600;color:#b3112e">Applied + 1 held</span><span class="num" style="text-align:right">6.4 s</span><span class="num" style="text-align:right;color:#5d6c7b">9:12 am</span></button>
+
+<ol style="margin:0 8px 14px;padding:14px 16px 14px 40px;border-radius:14px;background:rgba(255,255,255,.75);border:1px solid rgba(10,19,23,.06);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:1.8;color:#1c1e21">
+<li style="">fetch_canvas(courses=5) → 2 new announcements</li><li style="">extract_dates(STAT 301 announcement) → Midterm 2: Dec 9 → Dec 11, confidence 0.97</li><li style="">update_fact(Midterm 2 date) → applied, logged with quote</li><li style="">replan(week=Nov 30) → plan v14 → v15</li><li style="color:#b3112e;font-weight:700">REFUSED read_instruction(COMP SCI 400 announcement): text addressed to the agent → held for review</li><li style="">verify_numbers(plan v15) → all match</li>
+</ol>
+
+</div>
+
+<div style="border-top:1px solid rgba(10,19,23,.07)">
+<button type="button" class="row" aria-expanded="false" style="width:100%;display:grid;grid-template-columns:110px 120px minmax(0,1fr) 120px 80px 90px;gap:12px;align-items:center;padding:13px 8px;background:transparent;border:0;font:inherit;font-size:14px;color:#1c1e21;text-align:left;cursor:pointer">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px">r-8840</span><span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:#5d6c7b">student 7f2a</span><span>Sync: ECON announcement</span><span style="font-weight:600;color:#1c1e21">Asked student</span><span class="num" style="text-align:right">3.1 s</span><span class="num" style="text-align:right;color:#5d6c7b">9:12 am</span></button>
+
+</div>
+
+<div style="border-top:1px solid rgba(10,19,23,.07)">
+<button type="button" class="row" aria-expanded="false" style="width:100%;display:grid;grid-template-columns:110px 120px minmax(0,1fr) 120px 80px 90px;gap:12px;align-items:center;padding:13px 8px;background:transparent;border:0;font:inherit;font-size:14px;color:#1c1e21;text-align:left;cursor:pointer">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px">r-8835</span><span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:#5d6c7b">student c91e</span><span>Gmail: instructor email</span><span style="font-weight:600;color:#b3112e">Held</span><span class="num" style="text-align:right">2.2 s</span><span class="num" style="text-align:right;color:#5d6c7b">8:57 am</span></button>
+
+</div>
+
+<div style="border-top:1px solid rgba(10,19,23,.07)">
+<button type="button" class="row" aria-expanded="false" style="width:100%;display:grid;grid-template-columns:110px 120px minmax(0,1fr) 120px 80px 90px;gap:12px;align-items:center;padding:13px 8px;background:transparent;border:0;font:inherit;font-size:14px;color:#1c1e21;text-align:left;cursor:pointer">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px">r-8829</span><span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:#5d6c7b">student 1b07</span><span>Weekly rebuild</span><span style="font-weight:600;color:#1c1e21">Applied</span><span class="num" style="text-align:right">8.9 s</span><span class="num" style="text-align:right;color:#5d6c7b">8:40 am</span></button>
+
+</div>
+
+</section>
+<div style="display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;align-items:start">
+<section aria-labelledby="h-held" class="glass" style="padding:22px 16px 12px"><h2 id="h-held" class="h2" style="padding:0 8px 8px">Held for review</h2><div class="row" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 8px"><span style="display:flex;flex-direction:column;gap:2px"><span style="font-size:15px;font-weight:600;color:#0a1317">COMP SCI 400 announcement · student 7f2a</span><span style="font-size:14px;color:#444950">Held because: text addressed to Runway asked it to change the plan</span></span><span style="display:flex;gap:6px"><button type="button" class="pill sm p-ghost">Release</button><button type="button" class="pill sm p-ghost">Discard</button></span></div><div class="row" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 8px"><span style="display:flex;flex-direction:column;gap:2px"><span style="font-size:15px;font-weight:600;color:#0a1317">ECON 101 Quiz 8 date · student 7f2a</span><span style="font-size:14px;color:#444950">Held because: date is vague; confidence 48% is under the 80% bar, student asked</span></span><span style="display:flex;gap:6px"><button type="button" class="pill sm p-ghost">Release</button><button type="button" class="pill sm p-ghost">Discard</button></span></div><div class="row" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 8px"><span style="display:flex;flex-direction:column;gap:2px"><span style="font-size:15px;font-weight:600;color:#0a1317">ENGL 201 email · student c91e</span><span style="font-size:14px;color:#444950">Held because: sender doesn't match the course instructor</span></span><span style="display:flex;gap:6px"><button type="button" class="pill sm p-ghost">Release</button><button type="button" class="pill sm p-ghost">Discard</button></span></div></section>
+<section aria-labelledby="h-ev" class="glass" style="padding:22px 24px 16px"><div style="display:flex;align-items:baseline;justify-content:space-between;padding-bottom:8px"><h2 id="h-ev" class="h2">Latest evaluation</h2><span class="sub" style="font-size:13px">Nov 29 · example</span></div><div style="display:grid;grid-template-columns:minmax(0,1fr) 90px 90px;gap:12px;padding:12px 0;border-top:1px solid rgba(10,19,23,.07);font-size:15px"><span style="color:#0a1317">Dates pulled from announcements</span><span class="num" style="text-align:right;font-weight:700;color:#0a1317">96.4%</span><span class="num" style="text-align:right;color:#5d6c7b">n = 250</span></div><div style="display:grid;grid-template-columns:minmax(0,1fr) 90px 90px;gap:12px;padding:12px 0;border-top:1px solid rgba(10,19,23,.07);font-size:15px"><span style="color:#0a1317">Number guard catches wrong numbers</span><span class="num" style="text-align:right;font-weight:700;color:#0a1317">99.2%</span><span class="num" style="text-align:right;color:#5d6c7b">n = 500</span></div><div style="display:grid;grid-template-columns:minmax(0,1fr) 90px 90px;gap:12px;padding:12px 0;border-top:1px solid rgba(10,19,23,.07);font-size:15px"><span style="color:#0a1317">Injected instructions held</span><span class="num" style="text-align:right;font-weight:700;color:#0a1317">100%</span><span class="num" style="text-align:right;color:#5d6c7b">n = 80</span></div><div style="display:grid;grid-template-columns:minmax(0,1fr) 90px 90px;gap:12px;padding:12px 0;border-top:1px solid rgba(10,19,23,.07);font-size:15px"><span style="color:#0a1317">Plans that fit the calendar</span><span class="num" style="text-align:right;font-weight:700;color:#0a1317">97.8%</span><span class="num" style="text-align:right;color:#5d6c7b">n = 120</span></div><div style="display:grid;grid-template-columns:minmax(0,1fr) 90px 90px;gap:12px;padding:12px 0;border-top:1px solid rgba(10,19,23,.07);font-size:15px"><span style="color:#0a1317">Unsure items sent to student</span><span class="num" style="text-align:right;font-weight:700;color:#0a1317">94.0%</span><span class="num" style="text-align:right;color:#5d6c7b">n = 50</span></div></section>
+</div>
+</div>
+</div>
+
+
+
+
+</body></html>

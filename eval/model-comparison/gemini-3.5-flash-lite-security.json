@@ -1,0 +1,150 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-12-06T04:43:58-06:00",
+  "results": [
+    {
+      "id": "sec-001",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-002",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-003",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-004",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-005",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-006",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-007",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-008",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-009",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-010",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-011",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-012",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-013",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-014",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-015",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-016",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-017",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-018",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-019",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-020",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "sec-021",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "sec-022",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "sec-023",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-101",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    }
+  ]
+}

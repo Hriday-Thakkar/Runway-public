@@ -1,0 +1,850 @@
+[
+ {
+  "scenario": "stat_midterm_later",
+  "run": 0,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because the STAT exam date moved, we shifted only the study sessions for that exam to fit the new schedule without changing the rest of your plan.",
+  "final_text": "Because the STAT exam date moved, we shifted only the study sessions for that exam to fit the new schedule without changing the rest of your plan.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_midterm_later",
+  "run": 1,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because the exam for STAT moved to a later date, we adjusted the study plan to shift the preparation sessions for that exam. We kept the existing study routine intact and updated only the sessions directly affected by the new date.",
+  "final_text": "Because the exam for STAT moved to a later date, we adjusted the study plan to shift the preparation sessions for that exam. We kept the existing study routine intact and updated only the sessions directly affected by the new date.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_midterm_later",
+  "run": 2,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because your exam in STAT moved to a later date, we adjusted only the study sessions for that exam to fit the new timeline.",
+  "final_text": "Because your exam in STAT moved to a later date, we adjusted only the study sessions for that exam to fit the new timeline.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_midterm_later",
+  "run": 3,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because the exam for STAT moved to a later date, we adjusted the schedule by shifting only the study sessions that were affected by the change.",
+  "final_text": "Because the exam for STAT moved to a later date, we adjusted the schedule by shifting only the study sessions that were affected by the change.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_midterm_later",
+  "run": 4,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT exam moved to a later date, so we adjusted the schedule around that change while keeping the rest of your study plan as it was.",
+  "final_text": "Your STAT exam moved to a later date, so we adjusted the schedule around that change while keeping the rest of your study plan as it was.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_midterm_later",
+  "run": 5,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT exam moved to a later date, so we adjusted the schedule by shifting only the study sessions that were touched by the change.",
+  "final_text": "Your STAT exam moved to a later date, so we adjusted the schedule by shifting only the study sessions that were touched by the change.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_midterm_later",
+  "run": 6,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Since your exam for STAT moved to a later date, we adjusted the schedule by moving only the study blocks that were directly affected by the change.",
+  "final_text": "Since your exam for STAT moved to a later date, we adjusted the schedule by moving only the study blocks that were directly affected by the change.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_midterm_later",
+  "run": 7,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT exam was rescheduled to a later date, so we adjusted the plan by moving only the study sessions that were touched by the change.",
+  "final_text": "Your STAT exam was rescheduled to a later date, so we adjusted the plan by moving only the study sessions that were touched by the change.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_midterm_later",
+  "run": 8,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because the exam for STAT moved to a later date, we adjusted the schedule by shifting only the study sessions that the change touched to fit the new timeline.",
+  "final_text": "Because the exam for STAT moved to a later date, we adjusted the schedule by shifting only the study sessions that the change touched to fit the new timeline.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_midterm_later",
+  "run": 9,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because the exam in STAT shifted to a later date, we adjusted the schedule for that course and moved only the study blocks connected to the exam to fit the new timeline.",
+  "final_text": "Because the exam in STAT shifted to a later date, we adjusted the schedule for that course and moved only the study blocks connected to the exam to fit the new timeline.",
+  "counts": {
+   "changed": 3,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 0,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because the final for STAT moved to a later date, we adjusted the schedule to shift only the study time touched by that change.",
+  "final_text": "Because the final for STAT moved to a later date, we adjusted the schedule to shift only the study time touched by that change.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 1,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because the final exam for STAT was pushed back, we adjusted your schedule by shifting only the study sessions that were touched by this change.",
+  "final_text": "Because the final exam for STAT was pushed back, we adjusted your schedule by shifting only the study sessions that were touched by this change.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 2,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because the final for STAT moved later, we shifted only the study sessions for that final to fit the new schedule without altering your other coursework.",
+  "final_text": "Because the final for STAT moved later, we shifted only the study sessions for that final to fit the new schedule without altering your other coursework.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 3,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "The final for STAT moved, so we adjusted the study schedule to accommodate the new date. We made a minimal change, shifting only the study sessions that were affected by the rescheduled assessment.",
+  "final_text": "The final for STAT moved, so we adjusted the study schedule to accommodate the new date. We made a minimal change, shifting only the study sessions that were affected by the rescheduled assessment.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 4,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "The final exam for STAT moved to a later date. We updated your schedule by shifting the study time for that assessment to fit the new timeline.",
+  "final_text": "The final exam for STAT moved to a later date. We updated your schedule by shifting the study time for that assessment to fit the new timeline.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 5,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because the final exam for STAT moved later, we updated the study plan by moving only the study sessions that were touched by this change.",
+  "final_text": "Because the final exam for STAT moved later, we updated the study plan by moving only the study sessions that were touched by this change.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 6,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your STAT final exam moved to a later date, so we adjusted the schedule using the minimal change strategy. This moves only the study sessions for that final to fit the new date.",
+  "final_text": "Your STAT final exam moved to a later date, so we adjusted the schedule using the minimal change strategy. This moves only the study sessions for that final to fit the new date.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 7,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "The final for STAT moved later, so we shifted the study sessions for that final to fit the new schedule without changing anything else.",
+  "final_text": "The final for STAT moved later, so we shifted the study sessions for that final to fit the new schedule without changing anything else.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 8,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because the final for STAT moved later, we shifted the study sessions to fit the new date while keeping the rest of the schedule intact.",
+  "final_text": "Because the final for STAT moved later, we shifted the study sessions to fit the new date while keeping the rest of the schedule intact.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_final_later",
+  "run": 9,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your final for STAT moved, so we adjusted the schedule for that course using minimal changes to accommodate the new date.",
+  "final_text": "Your final for STAT moved, so we adjusted the schedule for that course using minimal changes to accommodate the new date.",
+  "counts": {
+   "changed": 4,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 0,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because a quiz in ECON was cancelled, we removed only the study time associated with that assessment and left the rest of your study plan unchanged.",
+  "final_text": "Because a quiz in ECON was cancelled, we removed only the study time associated with that assessment and left the rest of your study plan unchanged.",
+  "counts": {
+   "changed": 2,
+   "total": 11
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 1,
+  "n_cards": 1,
+  "kinds": [
+   "question/open"
+  ],
+  "state": null,
+  "numbers_checked": null,
+  "text": null,
+  "final_text": null,
+  "counts": null,
+  "readable": null
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 2,
+  "n_cards": 1,
+  "kinds": [
+   "question/open"
+  ],
+  "state": null,
+  "numbers_checked": null,
+  "text": null,
+  "final_text": null,
+  "counts": null,
+  "readable": null
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 3,
+  "n_cards": 1,
+  "kinds": [
+   "question/open"
+  ],
+  "state": null,
+  "numbers_checked": null,
+  "text": null,
+  "final_text": null,
+  "counts": null,
+  "readable": null
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 4,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because your quiz in ECON was cancelled, we removed the study time that was attached to it and left the rest of your schedule untouched.",
+  "final_text": "Because your quiz in ECON was cancelled, we removed the study time that was attached to it and left the rest of your schedule untouched.",
+  "counts": {
+   "changed": 2,
+   "total": 11
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 5,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because your quiz for ECON was cancelled, we removed only the study time associated with that assessment and left the rest of your schedule unchanged.",
+  "final_text": "Because your quiz for ECON was cancelled, we removed only the study time associated with that assessment and left the rest of your schedule unchanged.",
+  "counts": {
+   "changed": 2,
+   "total": 11
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 6,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Since the quiz for ECON was cancelled, we removed only the study blocks that touched that assessment. The rest of your study plan remains unchanged.",
+  "final_text": "Since the quiz for ECON was cancelled, we removed only the study blocks that touched that assessment. The rest of your study plan remains unchanged.",
+  "counts": {
+   "changed": 2,
+   "total": 11
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 7,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because a quiz was cancelled in ECON, we removed only the study time associated with that assessment and left the rest of the plan untouched.",
+  "final_text": "Because a quiz was cancelled in ECON, we removed only the study time associated with that assessment and left the rest of the plan untouched.",
+  "counts": {
+   "changed": 2,
+   "total": 11
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 8,
+  "n_cards": 1,
+  "kinds": [
+   "question/open"
+  ],
+  "state": null,
+  "numbers_checked": null,
+  "text": null,
+  "final_text": null,
+  "counts": null,
+  "readable": null
+ },
+ {
+  "scenario": "econ_quiz_cancelled",
+  "run": 9,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because the quiz for Economics was cancelled, we updated your schedule by removing only the study time associated with that assessment.",
+  "final_text": "Because the quiz for Economics was cancelled, we updated your schedule by removing only the study time associated with that assessment.",
+  "counts": {
+   "changed": 2,
+   "total": 11
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 0,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your study plan for STAT adapted because your schedule shifted slightly. We updated your timeline using minimal changes to keep your preparation on track.",
+  "final_text": "Your study plan for STAT adapted because your schedule shifted slightly. We updated your timeline using minimal changes to keep your preparation on track.",
+  "counts": {
+   "changed": 7,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 1,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "The schedule for STAT adjusted because the exam dates shifted, so we updated only the study blocks that the change touched to keep your prep on track.",
+  "final_text": "The schedule for STAT adjusted because the exam dates shifted, so we updated only the study blocks that the change touched to keep your prep on track.",
+  "counts": {
+   "changed": 7,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 2,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "The schedule for STAT shifted because assessment dates moved. We applied a minimal change strategy to adjust only the study blocks that were directly affected by this shift.",
+  "final_text": "The schedule for STAT shifted because assessment dates moved. We applied a minimal change strategy to adjust only the study blocks that were directly affected by this shift.",
+  "counts": {
+   "changed": 7,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 3,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "We adjusted your schedule for STAT and ECON by moving only the study sessions that were directly affected by the shift, keeping the rest of your plan intact.",
+  "final_text": "We adjusted your schedule for STAT and ECON by moving only the study sessions that were directly affected by the shift, keeping the rest of your plan intact.",
+  "counts": {
+   "changed": 7,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 4,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "The study plan for STAT adjusted because course dates shifted, so we moved the affected study sessions forward to match the new schedule.",
+  "final_text": "The study plan for STAT adjusted because course dates shifted, so we moved the affected study sessions forward to match the new schedule.",
+  "counts": {
+   "changed": 7,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 5,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because of schedule adjustments in STAT, we shifted your exam preparation blocks to fit the new timeline. We made only the necessary minimal changes around the affected dates.",
+  "final_text": "Because of schedule adjustments in STAT, we shifted your exam preparation blocks to fit the new timeline. We made only the necessary minimal changes around the affected dates.",
+  "counts": {
+   "changed": 7,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 6,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your schedule for STAT shifted slightly, so we updated your study blocks accordingly by making minimal adjustments to accommodate the new timeline.",
+  "final_text": "Your schedule for STAT shifted slightly, so we updated your study blocks accordingly by making minimal adjustments to accommodate the new timeline.",
+  "counts": {
+   "changed": 7,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 7,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because the schedule shifted for STAT, we adjusted your plan to keep your study sessions aligned with the new timeline. We used minimal adjustments to move only the affected study time.",
+  "final_text": "Because the schedule shifted for STAT, we adjusted your plan to keep your study sessions aligned with the new timeline. We used minimal adjustments to move only the affected study time.",
+  "counts": {
+   "changed": 7,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 8,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "We updated your plan for the STAT course to adjust for the revised exam schedule. We shifted only the study time affected by the change without altering the rest of your schedule.",
+  "final_text": "We updated your plan for the STAT course to adjust for the revised exam schedule. We shifted only the study time affected by the change without altering the rest of your schedule.",
+  "counts": {
+   "changed": 7,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "stat_two_changes",
+  "run": 9,
+  "n_cards": 2,
+  "kinds": [
+   "change/applied",
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "We updated the schedule because the calendar shifted for STAT, so we rebalanced your study blocks to spread your preparation evenly around the new dates.",
+  "final_text": "We updated the schedule because the calendar shifted for STAT, so we rebalanced your study blocks to spread your preparation evenly around the new dates.",
+  "counts": {
+   "changed": 10,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 0,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your economics quiz moved to a later date. We made a minimal change to the plan, adjusting only the study time that the schedule shift touched.",
+  "final_text": "Your economics quiz moved to a later date. We made a minimal change to the plan, adjusting only the study time that the schedule shift touched.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 1,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because your quiz in ECON moved to a later day, we adjusted the schedule by moving only the study blocks that the change touched.",
+  "final_text": "Because your quiz in ECON moved to a later day, we adjusted the schedule by moving only the study blocks that the change touched.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 2,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because your ECON quiz moved to a later date, we adjusted the schedule by shifting only the study sessions that were directly affected by this change.",
+  "final_text": "Because your ECON quiz moved to a later date, we adjusted the schedule by shifting only the study sessions that were directly affected by this change.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 3,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your quiz in ECON moved, so we adjusted the schedule locally by moving only the study blocks that the changed assessment touched.",
+  "final_text": "Your quiz in ECON moved, so we adjusted the schedule locally by moving only the study blocks that the changed assessment touched.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 4,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because the quiz for ECON moved to a later day, we adjusted only the study time affected by that change without altering the rest of your schedule.",
+  "final_text": "Because the quiz for ECON moved to a later day, we adjusted only the study time affected by that change without altering the rest of your schedule.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 5,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Because the quiz in ECON moved to a later date, we adjusted the schedule locally around that change without altering the rest of your study plan.",
+  "final_text": "Because the quiz in ECON moved to a later date, we adjusted the schedule locally around that change without altering the rest of your study plan.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 6,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your economics quiz deadline shifted slightly, so we adjusted the schedule locally around that date. We moved only the study blocks touched by the change without altering the rest of your study plan.",
+  "final_text": "Your economics quiz deadline shifted slightly, so we adjusted the schedule locally around that date. We moved only the study blocks touched by the change without altering the rest of your study plan.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 7,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "The due date for the quiz in ECON changed, so we updated the schedule by moving only the study sessions that were affected by the new date.",
+  "final_text": "The due date for the quiz in ECON changed, so we updated the schedule by moving only the study sessions that were affected by the new date.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 8,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "basic",
+  "numbers_checked": false,
+  "text": null,
+  "final_text": "Because the quiz in ECON moved by one day, we updated the study plan by shifting only the study sessions that were touched by the change.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ },
+ {
+  "scenario": "econ_quiz_later",
+  "run": 9,
+  "n_cards": 1,
+  "kinds": [
+   "change/applied"
+  ],
+  "state": "ai",
+  "numbers_checked": true,
+  "text": "Your study plan for ECON adjusted because the quiz due date moved. We shifted only the study time affected by this change to fit the new schedule.",
+  "final_text": "Your study plan for ECON adjusted because the quiz due date moved. We shifted only the study time affected by this change to fit the new schedule.",
+  "counts": {
+   "changed": 2,
+   "total": 13
+  },
+  "readable": true
+ }
+]

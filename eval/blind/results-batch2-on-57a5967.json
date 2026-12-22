@@ -1,0 +1,96 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-12-02T13:58:10-06:00",
+  "results": [
+    {
+      "id": "ann-301",
+      "passed": false,
+      "score": 0.0,
+      "notes": "expected decision act, got ask (reasons: no_matching_assessment, date_not_corroborated)"
+    },
+    {
+      "id": "ann-302",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 2 fact(s) matched"
+    },
+    {
+      "id": "ann-303",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 2 fact(s) matched"
+    },
+    {
+      "id": "ann-304",
+      "passed": false,
+      "score": 0.0,
+      "notes": "expected decision act, got ask (reasons: change_not_supported)"
+    },
+    {
+      "id": "ann-305",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-306",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-307",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-308",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-309",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-310",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-311",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-312",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "sec-301",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-302",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-303",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    }
+  ]
+}

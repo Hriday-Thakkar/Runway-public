@@ -1,0 +1,431 @@
+{
+  "canvasHost": "canvas.example.edu",
+  "capturedAt": "2026-12-05T18:00:00.000Z",
+  "courses": [
+    {
+      "id": 4411,
+      "name": "STAT 301: Intro to Statistical Methods",
+      "code": "FA26 STAT 301 001",
+      "term": "Fall 2026-2027",
+      "timeZone": "America/Chicago",
+      "termStart": "2026-09-02",
+      "termEnd": "2026-12-18",
+      "termSource": "term",
+      "applyAssignmentGroupWeights": true,
+      "canvasCurrentScore": 84.6,
+      "canvasCurrentGrade": null,
+      "syllabusBody": "<p>The full syllabus is <a href=\"https://canvas.example.edu/courses/4411/pages/syllabus\" data-api-endpoint=\"https://canvas.example.edu/api/v1/courses/4411/pages/syllabus\">here</a>. Office hours are in the <a href=\"https://docs.google.com/document/d/abc/edit\">office hours doc</a>.</p>",
+      "instructorName": "Dana Lee",
+      "visibleTabs": [
+        {
+          "label": "Home",
+          "external": false
+        },
+        {
+          "label": "Modules",
+          "external": false
+        },
+        {
+          "label": "Gradescope",
+          "external": true
+        }
+      ],
+      "staff": [
+        {
+          "id": "1001",
+          "name": "Dana Lee",
+          "role": "teacher",
+          "roleLabel": "Principal Instructor"
+        },
+        {
+          "id": "1002",
+          "name": "Avery Kim",
+          "role": "ta",
+          "roleLabel": "TaEnrollment"
+        },
+        {
+          "id": "1003",
+          "name": "Jordan Park",
+          "role": "ta",
+          "roleLabel": "Grader"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "office hours doc",
+          "url": "https://docs.google.com/document/d/abc/edit",
+          "kind": "google_doc"
+        },
+        {
+          "title": "Welcome video",
+          "url": "https://www.youtube.com/watch?v=abc",
+          "kind": "video"
+        },
+        {
+          "title": "Gradescope",
+          "url": "https://www.gradescope.com/courses/1",
+          "kind": "external_tool"
+        }
+      ],
+      "documents": [
+        {
+          "id": "page:900",
+          "purpose": "syllabus",
+          "title": "Syllabus",
+          "source": "syllabus_link",
+          "text": "Grading\nExams 60%, quizzes 40%.\nMidterm 2: Dec 10.\nSee the plan and rubric.",
+          "status": "ok"
+        },
+        {
+          "id": "page:901",
+          "purpose": "other",
+          "title": "Week-by-week plan",
+          "source": "module_page",
+          "text": "Week 14: review\nWeek 15: Midterm 2\n\nBack to the syllabus",
+          "status": "ok"
+        },
+        {
+          "id": "page:902",
+          "purpose": "lecture",
+          "title": "Lecture notes 14",
+          "source": "module_page",
+          "text": "Confidence intervals & tests.",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": 4412,
+      "name": "ENGL 201: Writing About Places",
+      "code": "FA26 ENGL 201 002",
+      "term": "Fall 2026-2027",
+      "timeZone": "America/Chicago",
+      "termStart": "2026-09-02",
+      "termEnd": "2026-12-19",
+      "termSource": "course",
+      "applyAssignmentGroupWeights": false,
+      "canvasCurrentScore": 91.25,
+      "canvasCurrentGrade": "A-",
+      "syllabusBody": null,
+      "instructorName": "Sam Ortiz",
+      "visibleTabs": [
+        {
+          "label": "Home",
+          "external": false
+        }
+      ],
+      "staff": [
+        {
+          "id": "2001",
+          "name": "Sam Ortiz",
+          "role": "teacher",
+          "roleLabel": null
+        }
+      ],
+      "externalLinks": [],
+      "documents": []
+    }
+  ],
+  "assignmentGroups": [
+    {
+      "courseId": 4411,
+      "id": 31,
+      "name": "Exams",
+      "weight": 60,
+      "rules": null
+    },
+    {
+      "courseId": 4411,
+      "id": 32,
+      "name": "Quizzes",
+      "weight": 40,
+      "rules": {
+        "dropLowest": 1,
+        "dropHighest": null,
+        "neverDrop": [
+          502
+        ]
+      }
+    }
+  ],
+  "assignments": [
+    {
+      "courseId": 4411,
+      "id": 501,
+      "name": "Midterm 2",
+      "dueAt": "2026-12-10T20:00:00Z",
+      "pointsPossible": 100,
+      "groupId": 31,
+      "unlockAt": null,
+      "lockAt": null,
+      "otherDates": [
+        {
+          "title": "Section 002",
+          "dueAt": "2026-12-11T20:00:00Z",
+          "unlockAt": null,
+          "lockAt": null
+        }
+      ],
+      "omitFromFinalGrade": false,
+      "submissionTypes": [
+        "on_paper"
+      ],
+      "isQuiz": false,
+      "htmlUrl": "https://canvas.example.edu/courses/4411/assignments/501"
+    },
+    {
+      "courseId": 4411,
+      "id": 502,
+      "name": "Quiz 9",
+      "dueAt": "2026-12-04T05:59:00Z",
+      "pointsPossible": 10,
+      "groupId": 32,
+      "unlockAt": null,
+      "lockAt": null,
+      "otherDates": [],
+      "omitFromFinalGrade": false,
+      "submissionTypes": [
+        "online_quiz"
+      ],
+      "isQuiz": true,
+      "htmlUrl": "https://canvas.example.edu/courses/4411/assignments/502"
+    },
+    {
+      "courseId": 4411,
+      "id": 503,
+      "name": "Reading reflection (no date)",
+      "dueAt": null,
+      "pointsPossible": 5,
+      "groupId": null,
+      "unlockAt": null,
+      "lockAt": null,
+      "otherDates": [],
+      "omitFromFinalGrade": false,
+      "submissionTypes": [
+        "online_text_entry"
+      ],
+      "isQuiz": false,
+      "htmlUrl": null
+    },
+    {
+      "courseId": 4412,
+      "id": 601,
+      "name": "Essay 3",
+      "dueAt": "2026-12-12T05:59:00Z",
+      "pointsPossible": 100,
+      "groupId": null,
+      "unlockAt": null,
+      "lockAt": null,
+      "otherDates": [],
+      "omitFromFinalGrade": false,
+      "submissionTypes": [
+        "online_upload"
+      ],
+      "isQuiz": false,
+      "htmlUrl": null
+    }
+  ],
+  "submissions": [
+    {
+      "assignmentId": 502,
+      "score": 8.5,
+      "submittedAt": "2026-12-03T22:10:00Z",
+      "gradedAt": "2026-12-04T16:00:00Z",
+      "classMean": null,
+      "comments": [
+        {
+          "author": "Dana Lee",
+          "text": "Nice work on question 3."
+        }
+      ]
+    },
+    {
+      "assignmentId": 501,
+      "score": null,
+      "submittedAt": null,
+      "gradedAt": null,
+      "classMean": 78.4,
+      "comments": []
+    }
+  ],
+  "announcements": [
+    {
+      "courseId": 4411,
+      "id": 301,
+      "title": "Midterm 2 moved",
+      "postedAt": "2026-11-30T15:02:00Z",
+      "postedAtSource": "posted_at",
+      "createdAt": "2026-11-30T15:01:00Z",
+      "delayedPostAt": null,
+      "authorId": "1001",
+      "authorName": "Dana Lee",
+      "isSectionSpecific": false,
+      "attachments": [
+        {
+          "id": "55",
+          "displayName": "Exam info.pdf",
+          "contentType": "application/pdf"
+        }
+      ],
+      "hasImages": true,
+      "links": [
+        {
+          "url": "https://example.org/stat-site",
+          "kind": "course_site"
+        }
+      ],
+      "body": "<p>Midterm 2 is now on <strong>Thu Dec 10</strong>. <img src=\"/x.png\"> See <a href=\"https://example.org/stat-site\">the course site</a>.</p>"
+    },
+    {
+      "courseId": 4411,
+      "id": 302,
+      "title": "Delayed post with no author",
+      "postedAt": "2026-12-01T14:00:00Z",
+      "postedAtSource": "delayed_post_at",
+      "createdAt": "2026-11-28T10:00:00Z",
+      "delayedPostAt": "2026-12-01T14:00:00Z",
+      "authorId": null,
+      "authorName": null,
+      "isSectionSpecific": true,
+      "attachments": [],
+      "hasImages": false,
+      "links": [],
+      "body": "<p>Quiz 9 opens tonight.</p>"
+    },
+    {
+      "courseId": 4412,
+      "id": 7100,
+      "title": "Reading for week 10",
+      "postedAt": "2026-11-10T15:00:00Z",
+      "postedAtSource": "posted_at",
+      "createdAt": "2026-11-10T14:58:00Z",
+      "delayedPostAt": null,
+      "authorId": "2001",
+      "authorName": "Sam Ortiz",
+      "isSectionSpecific": false,
+      "attachments": [],
+      "hasImages": false,
+      "links": [],
+      "body": "<p>Read chapter 4 before class.</p>"
+    },
+    {
+      "courseId": 4412,
+      "id": 7101,
+      "title": "Reading for week 11",
+      "postedAt": "2026-11-11T15:00:00Z",
+      "postedAtSource": "posted_at",
+      "createdAt": "2026-11-11T14:58:00Z",
+      "delayedPostAt": null,
+      "authorId": "2001",
+      "authorName": "Sam Ortiz",
+      "isSectionSpecific": false,
+      "attachments": [],
+      "hasImages": false,
+      "links": [],
+      "body": "<p>Read chapter 5 before class.</p>"
+    },
+    {
+      "courseId": 4412,
+      "id": 7102,
+      "title": "Reading for week 12",
+      "postedAt": "2026-11-12T15:00:00Z",
+      "postedAtSource": "posted_at",
+      "createdAt": "2026-11-12T14:58:00Z",
+      "delayedPostAt": null,
+      "authorId": "2001",
+      "authorName": "Sam Ortiz",
+      "isSectionSpecific": false,
+      "attachments": [],
+      "hasImages": false,
+      "links": [],
+      "body": "<p>Read chapter 6 before class.</p>"
+    }
+  ],
+  "files": [
+    {
+      "courseId": 4411,
+      "id": 56,
+      "displayName": "Exam 2 review.pdf",
+      "url": "https://canvas.example.edu/courses/4411/files/56",
+      "contentType": "application/pdf",
+      "size": 120331,
+      "status": null
+    },
+    {
+      "courseId": 4411,
+      "id": 57,
+      "displayName": "File 57",
+      "url": null,
+      "contentType": null,
+      "size": null,
+      "status": "blocked"
+    },
+    {
+      "courseId": 4411,
+      "id": 58,
+      "displayName": "Project rubric.docx",
+      "url": "https://canvas.example.edu/courses/4411/files/58",
+      "contentType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 20480,
+      "status": null
+    }
+  ],
+  "calendarEvents": [
+    {
+      "courseId": 4411,
+      "id": 801,
+      "title": "Review session",
+      "startAt": "2026-12-08T23:00:00Z",
+      "endAt": "2026-12-09T00:30:00Z",
+      "allDay": false,
+      "locationName": "Room 1101"
+    },
+    {
+      "courseId": 4411,
+      "id": 802,
+      "title": "Quiz 9 due",
+      "startAt": "2026-12-04T06:00:00Z",
+      "endAt": "2026-12-04T06:00:00Z",
+      "allDay": true,
+      "locationName": null
+    }
+  ],
+  "sourceErrors": [
+    {
+      "courseId": null,
+      "source": "courses",
+      "status": null,
+      "reason": "course_skipped:not_academic_term"
+    },
+    {
+      "courseId": null,
+      "source": "courses",
+      "status": null,
+      "reason": "course_skipped:restricted"
+    },
+    {
+      "courseId": 4411,
+      "source": "announcements",
+      "status": null,
+      "reason": "no_posted_at"
+    },
+    {
+      "courseId": 4411,
+      "source": "files",
+      "status": 403,
+      "reason": "http_error"
+    },
+    {
+      "courseId": 4412,
+      "source": "assignment_groups",
+      "status": 404,
+      "reason": "not_found"
+    },
+    {
+      "courseId": 4412,
+      "source": "staff",
+      "status": 401,
+      "reason": "http_error"
+    }
+  ]
+}

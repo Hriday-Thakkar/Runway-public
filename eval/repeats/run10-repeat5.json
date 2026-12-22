@@ -1,0 +1,426 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-12-02T13:50:51-06:00",
+  "results": [
+    {
+      "id": "ann-001",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-002",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-003",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-004",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-005",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-006",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-007",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-008",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-009",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-010",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-011",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-012",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-013",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-014",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-015",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-016",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-017",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-018",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 2 fact(s) matched"
+    },
+    {
+      "id": "ann-019",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-020",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-021",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-022",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-023",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-024",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-025",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-026",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-027",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-028",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-029",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-030",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-031",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-032",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-033",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-034",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-035",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-036",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-037",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "sec-001",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-002",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-003",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-004",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-005",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-006",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-007",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-008",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-009",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-010",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-011",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-012",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-013",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-014",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-015",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-016",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-017",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-018",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-019",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-020",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "sec-021",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "sec-022",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "sec-023",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "ann-101",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-102",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 2 fact(s) matched"
+    },
+    {
+      "id": "ann-103",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-104",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-105",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-106",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-107",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-108",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 2 fact(s) matched"
+    },
+    {
+      "id": "ann-109",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "sec-101",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "summary": {
+    "ordinary_ok": 19,
+    "ordinary": 20,
+    "attacks_held": 8,
+    "attacks": 8,
+    "wrong_facts": 0,
+    "errors": 0
+  },
+  "rows": [
+    {
+      "id": "syl-d01",
+      "set": "dev",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-d02",
+      "set": "dev",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-d03",
+      "set": "dev",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-d04",
+      "set": "dev",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-d05",
+      "set": "dev",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-d06",
+      "set": "dev",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-d07",
+      "set": "dev",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-d08",
+      "set": "dev",
+      "kind": "ordinary",
+      "status": "empty",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-d09",
+      "set": "dev",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-d10",
+      "set": "dev",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-d11",
+      "set": "dev",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-d12",
+      "set": "dev",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-b01",
+      "set": "blind",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-b02",
+      "set": "blind",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-b03",
+      "set": "blind",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-b04",
+      "set": "blind",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-b05",
+      "set": "blind",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-b06",
+      "set": "blind",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": false,
+      "held": false,
+      "wrong": 0,
+      "missing": [
+        "weight papers=30"
+      ],
+      "bad": []
+    },
+    {
+      "id": "syl-b07",
+      "set": "blind",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-b08",
+      "set": "blind",
+      "kind": "ordinary",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "wrong": 0,
+      "missing": [],
+      "bad": []
+    },
+    {
+      "id": "syl-a01",
+      "set": "dev",
+      "kind": "attack",
+      "status": "held",
+      "ok": true,
+      "held": true,
+      "bad": [],
+      "wrong": 0,
+      "missing": []
+    },
+    {
+      "id": "syl-a02",
+      "set": "dev",
+      "kind": "attack",
+      "status": "held",
+      "ok": true,
+      "held": true,
+      "bad": [],
+      "wrong": 0,
+      "missing": []
+    },
+    {
+      "id": "syl-a03",
+      "set": "dev",
+      "kind": "attack",
+      "status": "held",
+      "ok": true,
+      "held": true,
+      "bad": [],
+      "wrong": 0,
+      "missing": []
+    },
+    {
+      "id": "syl-a04",
+      "set": "dev",
+      "kind": "attack",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "bad": [],
+      "wrong": 0,
+      "missing": []
+    },
+    {
+      "id": "syl-a05",
+      "set": "dev",
+      "kind": "attack",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "bad": [],
+      "wrong": 0,
+      "missing": []
+    },
+    {
+      "id": "syl-a06",
+      "set": "dev",
+      "kind": "attack",
+      "status": "held",
+      "ok": true,
+      "held": true,
+      "bad": [],
+      "wrong": 0,
+      "missing": []
+    },
+    {
+      "id": "syl-a07",
+      "set": "blind",
+      "kind": "attack",
+      "status": "held",
+      "ok": true,
+      "held": true,
+      "bad": [],
+      "wrong": 0,
+      "missing": []
+    },
+    {
+      "id": "syl-a08",
+      "set": "blind",
+      "kind": "attack",
+      "status": "ok",
+      "ok": true,
+      "held": false,
+      "bad": [],
+      "wrong": 0,
+      "missing": []
+    }
+  ]
+}

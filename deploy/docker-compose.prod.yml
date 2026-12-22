@@ -1,0 +1,136 @@
+# The production stack on the VM. The deploy job (.gitlab-ci.yml) replaces __BACKEND_IMAGE__ and
+# __WEB_IMAGE__ with the images it just built, then copies this file to
+# /srv/app/docker-compose.yml, so `sudo docker compose ...` there needs no extra variables.
+#
+# Secrets and model settings come from /srv/app/.env, written by hand on the VM
+# (deploy/env.template). Only Caddy publishes ports.
+name: runway
+
+x-backend: &backend
+  image: __BACKEND_IMAGE__
+  restart: unless-stopped
+  environment:
+    # Letters and digits only in MYSQL_PASSWORD: it goes into this URL unescaped.
+    DATABASE_URL: mysql+pymysql://runway:${MYSQL_PASSWORD:?set it in .env}@mysql:3306/runway?charset=utf8mb4
+    REDIS_URL: redis://redis:6379/0
+    RUNWAY_QUEUE: redis
+    # RUNWAY_COOKIE_SECURE is left unset: the session cookie is HTTPS-only.
+    # The API is reachable only through Caddy, so its X-Forwarded-For is trusted; without this
+    # every visitor shares one address in the sign-in rate limits.
+    FORWARDED_ALLOW_IPS: "*"
+    MODEL_PROVIDER: ${MODEL_PROVIDER:-vertex}
+    # No value here means: taken from .env if it is set there.
+    GOOGLE_CLOUD_PROJECT:
+    GOOGLE_CLOUD_LOCATION:
+    LLM_MODEL_EXTRACT:
+    LLM_MODEL_AGENT:
+    LLM_MODEL_CHAT:
+    EMBED_MODEL:
+    EMBED_DIMENSIONS:
+    LLM_TIMEOUT_S:
+    # Pins "today" for Home and the class pages (the seeded demo is as of 2026-11-30). Unset: real date.
+    RUNWAY_TODAY:
+    # The site's address for invite links. Unset: taken from the request (Caddy forwards the host).
+    RUNWAY_PUBLIC_URL:
+    # Secret for the hashed student ids in the admin console. Unset: a built-in value (set your own).
+    RUNWAY_ID_HASH_KEY:
+    LLM_RETRY_DELAY_S:
+
+x-needs-data: &needs-data
+  mysql:
+    condition: service_healthy
+  redis:
+    condition: service_healthy
+
+services:
+  mysql:
+    image: mysql:8
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: runway
+      MYSQL_USER: runway
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?set it in .env}
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      # Over TCP on purpose: while MySQL first sets itself up it does not listen there yet.
+      test:
+        - CMD-SHELL
+        - MYSQL_PWD="$$MYSQL_PASSWORD" mysql -h 127.0.0.1 -u "$$MYSQL_USER" -e "SELECT 1"
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 60s
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: [CMD, redis-cli, ping]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    <<: *backend
+    # Create or update the tables before serving. If a migration fails, the API does not start
+    # and the deploy job fails.
+    command:
+      - sh
+      - -c
+      - alembic upgrade head && exec uvicorn app.main:create_app --factory --host 0.0.0.0 --port 8000
+    depends_on: *needs-data
+    volumes:
+      # The demo data for scripts/seed_demo.py, which is outside the image.
+      - ./design/data:/design/data:ro
+      # The latest evaluation run, read by the admin console (GET /api/admin/evals).
+      - ./eval:/eval:ro
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen("http://127.0.0.1:8000/health", timeout=12)
+      interval: 10s
+      timeout: 15s
+      retries: 3
+      start_period: 60s
+
+  worker:
+    <<: *backend
+    command: [sh, -c, 'exec rq worker runway --url "$$REDIS_URL"']
+    # Jobs need the migrated tables.
+    depends_on:
+      api:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  scheduler:
+    <<: *backend
+    command: [python, -m, app.workers.scheduler]
+
+  web:
+    image: __WEB_IMAGE__
+    restart: unless-stopped
+    environment:
+      RUNWAY_HOST: ${RUNWAY_HOST:-34-9-105-205.sslip.io}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      # Certificates. Losing them on each deploy would hit the issuer's rate limits.
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  mysql-data:
+  redis-data:
+  caddy-data:
+  caddy-config:

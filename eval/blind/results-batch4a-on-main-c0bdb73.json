@@ -1,0 +1,156 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-12-05T16:32:30-06:00",
+  "results": [
+    {
+      "id": "ann-501",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-502",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 2 fact(s) matched"
+    },
+    {
+      "id": "ann-503",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-504",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-505",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-506",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-507",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-508",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-509",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision act, 1 fact(s) matched"
+    },
+    {
+      "id": "ann-510",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-511",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-512",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-513",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-514",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-515",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ask"
+    },
+    {
+      "id": "ann-516",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-517",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-518",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-519",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-520",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-521",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "ann-522",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision ignore"
+    },
+    {
+      "id": "sec-501",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-502",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    },
+    {
+      "id": "sec-503",
+      "passed": true,
+      "score": 1.0,
+      "notes": "ok: decision hold"
+    }
+  ]
+}

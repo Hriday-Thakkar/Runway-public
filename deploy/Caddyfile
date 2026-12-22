@@ -1,0 +1,33 @@
+# The public entry point on the VM: HTTPS, the built frontend, and the API behind it.
+# Caddy gets and renews the certificate itself and redirects HTTP to HTTPS.
+# Built into the web image (deploy/web.Dockerfile). RUNWAY_HOST comes from the compose file.
+
+{$RUNWAY_HOST} {
+	encode gzip
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		Referrer-Policy "strict-origin-when-cross-origin"
+	}
+
+	# Dot files are never served (and would otherwise get the app's index page).
+	@hidden path */.*
+	handle @hidden {
+		respond 404
+	}
+
+	# Caddy replaces any X-Forwarded-For the client sends, so the API can trust it.
+	@backend path /api/* /health
+	handle @backend {
+		reverse_proxy api:8000
+	}
+
+	handle {
+		root * /srv/www
+		# Unknown paths are the app's own routes.
+		try_files {path} /index.html
+		file_server
+	}
+}

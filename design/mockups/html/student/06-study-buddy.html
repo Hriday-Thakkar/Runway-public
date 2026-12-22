@@ -1,0 +1,97 @@
+<!doctype html>
+<!-- Runway mock-up: student/06-study-buddy. Static snapshot of the approved design. Reference only: rebuild as components using DESIGN.md. -->
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>Study Buddy · Runway</title>
+
+<style>
+body{margin:0;background:#eef2f6}
+a{color:#0064e0;text-decoration:none}a:hover{color:#0457cb}
+.num{font-variant-numeric:tabular-nums}
+.glass{background:rgba(255,255,255,.64);-webkit-backdrop-filter:blur(28px) saturate(170%);backdrop-filter:blur(28px) saturate(170%);border:1px solid rgba(255,255,255,.75);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 0 0 1px rgba(10,19,23,.05),0 12px 32px -14px rgba(10,19,23,.14);border-radius:24px}
+.pill{box-sizing:border-box;min-height:44px;padding:0 22px;border-radius:100px;font-family:inherit;font-size:14px;font-weight:700;letter-spacing:-.14px;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;white-space:nowrap;transition:transform 120ms ease,background-color 160ms ease,border-color 160ms ease;text-decoration:none}
+.pill:active{transform:scale(.97)}
+.pill:focus-visible,.tab:focus-visible,.iconbtn:focus-visible,.chk:focus-visible{outline:2px solid #1876f2;outline-offset:3px}
+.sm{min-height:36px;padding:0 16px;font-size:13px}
+.p-ink{background:#0a1317;color:#ffffff;border:2px solid #0a1317}.p-ink:hover{color:#ffffff}.p-ink:active{background:#444950;border-color:#444950}
+.p-ghost{background:rgba(255,255,255,.55);color:#0a1317;border:2px solid rgba(10,19,23,.12)}.p-ghost:hover{border-color:rgba(10,19,23,.26);color:#0a1317}
+.p-link{background:transparent;color:#0064e0;border:2px solid transparent;padding:0 12px}
+.p-blue{background:#0064e0;color:#ffffff;border:2px solid #0064e0}.p-blue:hover{color:#ffffff}.p-blue:active{background:#0457cb}
+.p-dis{background:#dee3e9;color:#5d6c7b;border:2px solid #dee3e9;cursor:default}
+.tab{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:100px;font-size:14px;font-weight:700;letter-spacing:-.14px;color:#1c1e21;transition:background-color 160ms ease}
+.tab:hover{background:rgba(10,19,23,.05);color:#1c1e21}
+.iconbtn{position:relative;width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,.6);border:1px solid rgba(10,19,23,.08);color:#1c1e21;cursor:pointer;transition:transform 120ms ease;box-sizing:border-box}
+.iconbtn:active{transform:scale(.94)}
+.badge{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 11px;border-radius:100px;font-size:12px;font-weight:700;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;flex:none;display:inline-block}
+.row{transition:background-color 140ms ease;border-radius:16px}.row:hover{background:rgba(255,255,255,.65)}
+.cap{font-size:12px;font-weight:700;color:#5d6c7b;letter-spacing:.02em}
+.h2{margin:0;font-size:22px;line-height:1.3;font-weight:600;letter-spacing:-.4px;color:#0a1317}
+.sub{font-size:14px;color:#5d6c7b}
+.well{background:rgba(255,255,255,.7);border:1px solid rgba(10,19,23,.06);border-radius:16px}
+.chk{width:24px;height:24px;border-radius:50%;border:2px solid #b8c0c9;background:#ffffff;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex:none;padding:0;transition:background-color 140ms ease,border-color 140ms ease,transform 120ms ease}
+.chk:active{transform:scale(.9)}
+.tog{width:44px;height:26px;border-radius:100px;border:0;padding:3px;box-sizing:border-box;display:inline-flex;cursor:pointer;transition:background-color 160ms ease;flex:none}
+.knob{width:20px;height:20px;border-radius:50%;background:#ffffff;box-shadow:0 1px 3px rgba(10,19,23,.25);transition:transform 160ms ease}
+@media (prefers-reduced-motion:reduce){.pill,.tab,.iconbtn,.chk,.tog,.knob,.row{transition:none}}
+</style></head>
+<body>
+
+
+<div style="width:100%;min-height:100%;box-sizing:border-box;color:#1c1e21;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;letter-spacing:-.16px;-webkit-font-smoothing:antialiased;background-color:#eef2f6;background-image:radial-gradient(55% 45% at 8% 0%,#dce6f4 0%,rgba(238,242,246,0) 70%),radial-gradient(45% 40% at 96% 12%,#e2eee8 0%,rgba(238,242,246,0) 70%),radial-gradient(55% 45% at 70% 100%,#e8e5f2 0%,rgba(238,242,246,0) 70%)">
+<div style="max-width:1280px;margin:0 auto;padding:20px 40px 72px;box-sizing:border-box;display:flex;flex-direction:column;gap:28px">
+<nav aria-label="Main" class="glass" style="border-radius:100px;display:flex;align-items:center;gap:6px;padding:8px 8px 8px 20px;flex-wrap:wrap">
+<span style="display:inline-flex;align-items:center;gap:10px;margin-right:12px"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="13" fill="#0a1317"></circle><path d="M13 6.5v13" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2.2 2.6"></path><circle cx="8.5" cy="16" r="1.4" fill="#ffffff"></circle><circle cx="17.5" cy="16" r="1.4" fill="#ffffff"></circle><circle cx="8.5" cy="10.5" r="1.4" fill="#ffffff" opacity=".55"></circle><circle cx="17.5" cy="10.5" r="1.4" fill="#ffffff" opacity=".55"></circle></svg><span style="font-size:17px;font-weight:700;letter-spacing:-.3px">Runway</span></span>
+<a class="tab" href="#">Home</a><a class="tab" href="#">Plan</a><a class="tab" href="#">Classes</a><a class="tab" href="#" aria-current="page" style="background:#0a1317;color:#ffffff">Study Buddy</a><span style="flex:1"></span><span style="display:inline-flex;align-items:center;gap:6px;font-size:14px;color:#5d6c7b;margin-right:4px"><span style="color:#31a24c;display:inline-flex"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7.4 2.6 2.6L11 4.5"></path></svg></span>Synced 12 min ago</span>
+<a href="#" class="iconbtn" aria-label="Notifications, 2 need you"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 2.5a4.5 4.5 0 0 0-4.5 4.5v3.3L3 12.5h12l-1.5-2.2V7A4.5 4.5 0 0 0 9 2.5ZM7.3 15a1.8 1.8 0 0 0 3.4 0"></path></svg><span class="num" style="position:absolute;top:-2px;right:-2px;min-width:20px;height:20px;padding:0 5px;box-sizing:border-box;border-radius:100px;background:#e41e3f;color:#ffffff;font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;border:2px solid #ffffff">2</span></a>
+<a href="#" aria-label="Settings, Maya Okafor" style="width:44px;height:44px;border-radius:50%;background:#dee3e9;color:#0a1317;display:inline-flex;align-items:center;justify-content:center;font-size:14px;font-weight:700">MO</a>
+</nav>
+<div style="display:flex;flex-direction:column;gap:6px;padding:12px 8px 0;max-width:860px;width:100%;margin:0 auto;box-sizing:border-box">
+<h1 style="margin:0;font-size:36px;line-height:1.2;font-weight:600;letter-spacing:-.7px;color:#0a1317">Study Buddy</h1>
+<p style="margin:0;font-size:15px;color:#444950">An AI study helper that answers from your own classes. Not shared with instructors or your school.</p>
+</div>
+<div role="log" aria-label="Conversation" style="display:flex;flex-direction:column;gap:18px;max-width:860px;width:100%;margin:0 auto">
+<div style="align-self:flex-end;max-width:75%;padding:12px 18px;border-radius:22px 22px 6px 22px;background:#0a1317;color:#ffffff;font-size:16px">What does STAT Midterm 2 cover?</div>
+<div class="glass" style="align-self:flex-start;max-width:88%;padding:20px 22px;border-radius:22px 22px 22px 6px;display:flex;flex-direction:column;gap:12px">
+<p style="margin:0;font-size:16px;color:#1c1e21">Midterm 2 covers weeks 9 to 13: hypothesis tests for one and two means, confidence intervals, and reading p-values. It's on <strong>Fri Dec 11 at 11 am</strong> (moved from Dec 9).</p>
+<p style="margin:0;font-size:16px;color:#1c1e21">Based on your Quiz 3 feedback, spend extra time on stating conclusions from a p-value.</p>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><a href="#" style="display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 12px;border-radius:100px;background:rgba(255,255,255,.75);border:1px solid rgba(10,19,23,.08);font-size:13px;font-weight:600;color:#1c1e21"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#5d6c7b" stroke-width="1.5" aria-hidden="true"><path d="M3 1.5h4.5L9.5 3.5v7H3z"></path></svg>Syllabus p.3</a><a href="#" style="display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 12px;border-radius:100px;background:rgba(255,255,255,.75);border:1px solid rgba(10,19,23,.08);font-size:13px;font-weight:600;color:#1c1e21"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#5d6c7b" stroke-width="1.5" aria-hidden="true"><path d="M3 1.5h4.5L9.5 3.5v7H3z"></path></svg>Announcement Nov 20</a><a href="#" style="display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 12px;border-radius:100px;background:rgba(255,255,255,.75);border:1px solid rgba(10,19,23,.08);font-size:13px;font-weight:600;color:#1c1e21"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#5d6c7b" stroke-width="1.5" aria-hidden="true"><path d="M3 1.5h4.5L9.5 3.5v7H3z"></path></svg>Schedule week 15</a></div>
+</div>
+<div style="align-self:flex-end;max-width:75%;padding:12px 18px;border-radius:22px 22px 6px 22px;background:#0a1317;color:#ffffff;font-size:16px">I'm swamped this week</div>
+<div class="glass" style="align-self:flex-start;max-width:88%;width:640px;padding:20px 22px;border-radius:22px 22px 22px 6px;display:flex;flex-direction:column;gap:14px">
+<p style="margin:0;font-size:16px;color:#1c1e21">Here's a lighter week. Everything due this week keeps its time. Two things that aren't due yet move to Mon Dec 7.</p>
+<div class="well" style="padding:18px;display:flex;flex-direction:column;gap:12px">
+<div style="display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;text-align:center">
+<div style="display:flex;flex-direction:column"><span class="sub">Now</span><span class="num" style="font-size:30px;font-weight:600;letter-spacing:-.5px;color:#0a1317">31.5 h</span></div>
+<svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#5d6c7b" stroke-width="2" stroke-linecap="round" aria-label="becomes"><path d="M4 11h14M13 6l5 5-5 5"></path></svg>
+<div style="display:flex;flex-direction:column"><span class="sub">Lighter</span><span class="num" style="font-size:30px;font-weight:600;letter-spacing:-.5px;color:#0a1317">24 h</span></div>
+</div>
+<ul style="margin:0;padding:12px 0 0;list-style:none;border-top:1px solid rgba(10,19,23,.07);display:flex;flex-direction:column;gap:8px;font-size:14px">
+<li style="display:flex;justify-content:space-between;gap:12px"><span><span class="dot" style="background:#5d6c7b;margin-right:8px"></span>COMP SCI Project P5</span><span class="num" style="color:#444950">9.5 h → 5 h · 4.5 h moves to Mon Dec 7</span></li>
+<li style="display:flex;justify-content:space-between;gap:12px"><span><span class="dot" style="background:#31a24c;margin-right:8px"></span>MATH Midterm 2 problems</span><span class="num" style="color:#444950">4.5 h → 1.5 h · 3 h moves to Mon Dec 7</span></li>
+</ul>
+<span style="font-size:13px;color:#5d6c7b">The week of Dec 7 gets busier but stays Heavy, not Crunch.</span>
+</div>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="pill p-ink">Apply</button><button type="button" class="pill p-ghost">Cancel</button></div>
+
+
+<details style="font-size:13px;color:#5d6c7b"><summary style="cursor:pointer;min-height:28px">3 tool calls · every number checked</summary><ol style="margin:6px 0 0;padding-left:20px;font-family:ui-monospace,Menlo,monospace;font-size:12px;line-height:1.7"><li>get_plan(week=Nov 30) → 31.5 h</li><li>propose_lighter_week(target=24 h) → 2 moves</li><li>verify_numbers() → all match</li></ol></details>
+</div>
+</div>
+<div style="max-width:860px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;gap:8px;flex-wrap:wrap">
+<button type="button" class="pill sm p-ghost">What do I need on the final?</button><button type="button" class="pill sm p-ghost">What does Midterm 2 cover?</button><button type="button" class="pill sm p-ghost">I'm swamped this week</button>
+</div>
+<form class="glass" style="border-radius:100px;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 22px">
+<label for="ask" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Ask Study Buddy</label>
+<input id="ask" type="text" placeholder="Ask about your classes" style="flex:1;min-width:0;height:44px;border:0;background:transparent;font:inherit;font-size:16px;color:#0a1317;outline:none">
+<button type="submit" class="iconbtn" aria-label="Send" style="background:#0a1317;color:#ffffff;border-color:#0a1317"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 15V3M4 8l5-5 5 5"></path></svg></button>
+</form>
+</div>
+</div>
+</div>
+
+
+
+
+</body></html>

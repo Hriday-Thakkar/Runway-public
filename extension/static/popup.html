@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Runway</title>
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body>
+  <main class="app">
+    <div class="wordmark"><img src="icons/logo.svg" alt="" width="26" height="26"><span>Runway</span></div>
+
+    <section class="glass card" id="pair-view" hidden aria-labelledby="pair-title">
+      <h1 class="title" id="pair-title">Pair this browser</h1>
+      <p class="sub">Type the code from the Connect page in Runway.</p>
+      <form id="pair-form" class="stack" novalidate>
+        <div class="field">
+          <label for="code">Pairing code</label>
+          <input class="input code" id="code" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABCD-EFGH" required>
+        </div>
+        <details class="addresses">
+          <summary>Addresses</summary>
+          <div class="stack">
+            <div class="field">
+              <label for="runway">Runway address</label>
+              <input class="input" id="runway" name="runway" inputmode="url" spellcheck="false" required>
+            </div>
+            <div class="field">
+              <label for="canvas">Canvas address</label>
+              <input class="input" id="canvas" name="canvas" inputmode="url" spellcheck="false" required>
+            </div>
+          </div>
+        </details>
+        <p class="error" id="pair-error" role="alert" hidden></p>
+        <button class="pill p-ink" type="submit" id="pair-button">Pair</button>
+      </form>
+    </section>
+
+    <section class="glass card" id="status-view" hidden aria-labelledby="status-title">
+      <h1 class="title" id="status-title">Connected</h1>
+      <p class="status" aria-live="polite"><span class="badge" id="status-badge"></span><span class="meta" id="status-line"></span></p>
+      <p class="meta check" id="check-line" hidden></p>
+      <p class="sub" id="status-message" hidden></p>
+      <a class="pill p-ghost" id="canvas-login" href="#" target="_blank" rel="noopener" hidden>Log into Canvas</a>
+      <div class="actions">
+        <button class="pill p-ink" type="button" id="sync-button">Sync now</button>
+        <button class="pill p-link" type="button" id="unpair-button">Disconnect</button>
+      </div>
+      <p class="error" id="status-error" role="alert" hidden></p>
+    </section>
+
+    <p class="trust" id="trust">Read-only. Runway never sees your Canvas password, and nothing is posted to Canvas.</p>
+  </main>
+</body>
+</html>

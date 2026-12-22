@@ -1,0 +1,17 @@
+# Used by the `web` image in docker-compose.yml, which builds from the repo root.
+# Everything is left out unless listed, so secrets and local files cannot slip in.
+*
+!frontend
+!design
+!deploy/Caddyfile
+
+**/node_modules
+**/dist
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+**/*credentials*.json
+**/*service-account*.json
+frontend/test-results
+frontend/playwright-report

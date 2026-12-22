@@ -1,0 +1,129 @@
+<!doctype html>
+<!-- Runway mock-up: student/03-class-stat301. Static snapshot of the approved design. Reference only: rebuild as components using DESIGN.md. -->
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>STAT 301 · Runway</title>
+
+<style>
+body{margin:0;background:#eef2f6}
+a{color:#0064e0;text-decoration:none}a:hover{color:#0457cb}
+.num{font-variant-numeric:tabular-nums}
+.glass{background:rgba(255,255,255,.64);-webkit-backdrop-filter:blur(28px) saturate(170%);backdrop-filter:blur(28px) saturate(170%);border:1px solid rgba(255,255,255,.75);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 0 0 1px rgba(10,19,23,.05),0 12px 32px -14px rgba(10,19,23,.14);border-radius:24px}
+.pill{box-sizing:border-box;min-height:44px;padding:0 22px;border-radius:100px;font-family:inherit;font-size:14px;font-weight:700;letter-spacing:-.14px;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;white-space:nowrap;transition:transform 120ms ease,background-color 160ms ease,border-color 160ms ease;text-decoration:none}
+.pill:active{transform:scale(.97)}
+.pill:focus-visible,.tab:focus-visible,.iconbtn:focus-visible,.chk:focus-visible{outline:2px solid #1876f2;outline-offset:3px}
+.sm{min-height:36px;padding:0 16px;font-size:13px}
+.p-ink{background:#0a1317;color:#ffffff;border:2px solid #0a1317}.p-ink:hover{color:#ffffff}.p-ink:active{background:#444950;border-color:#444950}
+.p-ghost{background:rgba(255,255,255,.55);color:#0a1317;border:2px solid rgba(10,19,23,.12)}.p-ghost:hover{border-color:rgba(10,19,23,.26);color:#0a1317}
+.p-link{background:transparent;color:#0064e0;border:2px solid transparent;padding:0 12px}
+.p-blue{background:#0064e0;color:#ffffff;border:2px solid #0064e0}.p-blue:hover{color:#ffffff}.p-blue:active{background:#0457cb}
+.p-dis{background:#dee3e9;color:#5d6c7b;border:2px solid #dee3e9;cursor:default}
+.tab{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:100px;font-size:14px;font-weight:700;letter-spacing:-.14px;color:#1c1e21;transition:background-color 160ms ease}
+.tab:hover{background:rgba(10,19,23,.05);color:#1c1e21}
+.iconbtn{position:relative;width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,.6);border:1px solid rgba(10,19,23,.08);color:#1c1e21;cursor:pointer;transition:transform 120ms ease;box-sizing:border-box}
+.iconbtn:active{transform:scale(.94)}
+.badge{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 11px;border-radius:100px;font-size:12px;font-weight:700;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;flex:none;display:inline-block}
+.row{transition:background-color 140ms ease;border-radius:16px}.row:hover{background:rgba(255,255,255,.65)}
+.cap{font-size:12px;font-weight:700;color:#5d6c7b;letter-spacing:.02em}
+.h2{margin:0;font-size:22px;line-height:1.3;font-weight:600;letter-spacing:-.4px;color:#0a1317}
+.sub{font-size:14px;color:#5d6c7b}
+.well{background:rgba(255,255,255,.7);border:1px solid rgba(10,19,23,.06);border-radius:16px}
+.chk{width:24px;height:24px;border-radius:50%;border:2px solid #b8c0c9;background:#ffffff;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex:none;padding:0;transition:background-color 140ms ease,border-color 140ms ease,transform 120ms ease}
+.chk:active{transform:scale(.9)}
+.tog{width:44px;height:26px;border-radius:100px;border:0;padding:3px;box-sizing:border-box;display:inline-flex;cursor:pointer;transition:background-color 160ms ease;flex:none}
+.knob{width:20px;height:20px;border-radius:50%;background:#ffffff;box-shadow:0 1px 3px rgba(10,19,23,.25);transition:transform 160ms ease}
+@media (prefers-reduced-motion:reduce){.pill,.tab,.iconbtn,.chk,.tog,.knob,.row{transition:none}}
+</style></head>
+<body>
+
+
+<div style="width:100%;min-height:100%;box-sizing:border-box;color:#1c1e21;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;letter-spacing:-.16px;-webkit-font-smoothing:antialiased;background-color:#eef2f6;background-image:radial-gradient(55% 45% at 8% 0%,#dce6f4 0%,rgba(238,242,246,0) 70%),radial-gradient(45% 40% at 96% 12%,#e2eee8 0%,rgba(238,242,246,0) 70%),radial-gradient(55% 45% at 70% 100%,#e8e5f2 0%,rgba(238,242,246,0) 70%)">
+<div style="max-width:1280px;margin:0 auto;padding:20px 40px 72px;box-sizing:border-box;display:flex;flex-direction:column;gap:28px">
+<nav aria-label="Main" class="glass" style="border-radius:100px;display:flex;align-items:center;gap:6px;padding:8px 8px 8px 20px;flex-wrap:wrap">
+<span style="display:inline-flex;align-items:center;gap:10px;margin-right:12px"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="13" fill="#0a1317"></circle><path d="M13 6.5v13" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2.2 2.6"></path><circle cx="8.5" cy="16" r="1.4" fill="#ffffff"></circle><circle cx="17.5" cy="16" r="1.4" fill="#ffffff"></circle><circle cx="8.5" cy="10.5" r="1.4" fill="#ffffff" opacity=".55"></circle><circle cx="17.5" cy="10.5" r="1.4" fill="#ffffff" opacity=".55"></circle></svg><span style="font-size:17px;font-weight:700;letter-spacing:-.3px">Runway</span></span>
+<a class="tab" href="#">Home</a><a class="tab" href="#">Plan</a><a class="tab" href="#" aria-current="page" style="background:#0a1317;color:#ffffff">Classes</a><a class="tab" href="#">Study Buddy</a><span style="flex:1"></span><span style="display:inline-flex;align-items:center;gap:6px;font-size:14px;color:#5d6c7b;margin-right:4px"><span style="color:#31a24c;display:inline-flex"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7.4 2.6 2.6L11 4.5"></path></svg></span>Synced 12 min ago</span>
+<a href="#" class="iconbtn" aria-label="Notifications, 2 need you"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 2.5a4.5 4.5 0 0 0-4.5 4.5v3.3L3 12.5h12l-1.5-2.2V7A4.5 4.5 0 0 0 9 2.5ZM7.3 15a1.8 1.8 0 0 0 3.4 0"></path></svg><span class="num" style="position:absolute;top:-2px;right:-2px;min-width:20px;height:20px;padding:0 5px;box-sizing:border-box;border-radius:100px;background:#e41e3f;color:#ffffff;font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;border:2px solid #ffffff">2</span></a>
+<a href="#" aria-label="Settings, Maya Okafor" style="width:44px;height:44px;border-radius:50%;background:#dee3e9;color:#0a1317;display:inline-flex;align-items:center;justify-content:center;font-size:14px;font-weight:700">MO</a>
+</nav>
+<div style="display:flex;align-items:center;gap:8px;padding:8px 8px 0;font-size:14px;color:#5d6c7b"><a href="#" style="font-weight:700">Classes</a><span>/</span><span>STAT 301</span></div>
+<section aria-labelledby="h-cls" class="glass" style="padding:32px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:center">
+<div style="display:flex;flex-direction:column;gap:10px">
+<span style="display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:#5d6c7b"><span class="dot" style="background:#0064e0"></span>STAT 301 · Prof. Dana Lee</span>
+<h1 id="h-cls" style="margin:0;font-size:36px;line-height:1.2;font-weight:600;letter-spacing:-.7px;color:#0a1317">Intro to Statistical Methods</h1>
+<div style="display:flex;align-items:baseline;gap:14px;flex-wrap:wrap"><span style="font-size:22px;font-weight:600;color:#0a1317">On track</span><span class="num sub">confidence 0.75, down from 0.82 after Quiz 3</span></div>
+<p style="margin:0;font-size:17px;color:#1c1e21">You need <strong class="num">95.9%</strong> on the final for an AB, or <strong class="num">79.3%</strong> to keep your B.</p>
+</div>
+<div class="well" style="padding:22px;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;align-items:baseline;gap:12px"><span style="font-size:56px;line-height:1;font-weight:600;letter-spacing:-1.2px;color:#0a1317">B</span><span class="num" style="font-size:18px;color:#444950">83.1%</span></div>
+<div style="position:relative;height:8px;border-radius:100px;background:rgba(10,19,23,.08)"><div style="width:43.7%;height:100%;border-radius:100px;background:#0a1317"></div><span style="position:absolute;left:60%;top:-4px;width:2px;height:16px;border-radius:2px;background:#0064e0"></span></div>
+<span class="sub">Goal AB (88%). Bar runs from 70% to 100%.</span>
+<div style="border-top:1px solid rgba(10,19,23,.07);padding-top:10px;display:flex;justify-content:space-between;font-size:14px"><span style="color:#444950">Next</span><span style="color:#0a1317;font-weight:600">Midterm 2 · Fri Dec 11, 11 am</span></div>
+<div style="display:flex;justify-content:space-between;font-size:14px"><span style="color:#444950">Final</span><span style="color:#0a1317;font-weight:600">Wed Dec 16</span></div>
+</div>
+</section>
+
+<div style="display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px;align-items:start">
+<section aria-labelledby="h-why" class="glass" style="padding:24px 16px 16px;display:flex;flex-direction:column;gap:4px">
+<div style="padding:0 8px 6px"><h2 id="h-why" class="h2">Why Runway says “On track”</h2><p style="margin:2px 0 0" class="sub">Each line links to where it came from.</p></div>
+<ul style="margin:0;padding:0;list-style:none"><li class="row" style="display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:start;padding:12px 8px">
+<span style="width:28px;height:28px;border-radius:50%;background:rgba(10,19,23,.05);color:#444950;display:inline-flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="down"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5"></path></svg></span>
+<span style="font-size:15px;color:#1c1e21;padding-top:3px">Quiz 3: 12.5/20 (62.5%), below your target</span>
+<a href="#" style="font-size:13px;font-weight:700;white-space:nowrap;padding-top:5px">Canvas · Quiz 3 grade</a></li><li class="row" style="display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:start;padding:12px 8px">
+<span style="width:28px;height:28px;border-radius:50%;background:rgba(10,19,23,.05);color:#1e6b31;display:inline-flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="up"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"></path></svg></span>
+<span style="font-size:15px;color:#1c1e21;padding-top:3px">Well above the class mean of 40.5% on Quiz 3, so the drop counts less</span>
+<a href="#" style="font-size:13px;font-weight:700;white-space:nowrap;padding-top:5px">Canvas · Quiz 3 statistics</a></li><li class="row" style="display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:start;padding:12px 8px">
+<span style="width:28px;height:28px;border-radius:50%;background:rgba(10,19,23,.05);color:#444950;display:inline-flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="down"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5"></path></svg></span>
+<span style="font-size:15px;color:#1c1e21;padding-top:3px">Grade is 83.1%, 4.9 points under your AB goal of 88%</span>
+<a href="#" style="font-size:13px;font-weight:700;white-space:nowrap;padding-top:5px">Canvas · Gradebook</a></li><li class="row" style="display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:start;padding:12px 8px">
+<span style="width:28px;height:28px;border-radius:50%;background:rgba(10,19,23,.05);color:#1e6b31;display:inline-flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="up"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"></path></svg></span>
+<span style="font-size:15px;color:#1c1e21;padding-top:3px">Prof. Lee: “Good setup of H0 and Ha.”</span>
+<a href="#" style="font-size:13px;font-weight:700;white-space:nowrap;padding-top:5px">Quiz 3 feedback</a></li><li class="row" style="display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:start;padding:12px 8px">
+<span style="width:28px;height:28px;border-radius:50%;background:rgba(10,19,23,.05);color:#444950;display:inline-flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="down"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5"></path></svg></span>
+<span style="font-size:15px;color:#1c1e21;padding-top:3px">Prof. Lee: “You concluded ‘accept H0’ and misread the p-value in Q4.”</span>
+<a href="#" style="font-size:13px;font-weight:700;white-space:nowrap;padding-top:5px">Quiz 3 feedback</a></li><li class="row" style="display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:start;padding:12px 8px">
+<span style="width:28px;height:28px;border-radius:50%;background:rgba(10,19,23,.05);color:#1e6b31;display:inline-flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="up"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"></path></svg></span>
+<span style="font-size:15px;color:#1c1e21;padding-top:3px">On time for 94% of work this term, 1.2 days early on average</span>
+<a href="#" style="font-size:13px;font-weight:700;white-space:nowrap;padding-top:5px">Your submission history</a></li><li class="row" style="display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:start;padding:12px 8px">
+<span style="width:28px;height:28px;border-radius:50%;background:rgba(10,19,23,.05);color:#5d6c7b;display:inline-flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-label="steady"><path d="M3 8h10"></path></svg></span>
+<span style="font-size:15px;color:#1c1e21;padding-top:3px">Midterm 2 moved later to Fri Dec 11, which adds 2 days of prep</span>
+<a href="#" style="font-size:13px;font-weight:700;white-space:nowrap;padding-top:5px">Canvas announcement · Prof. Lee</a></li></ul>
+<div style="margin:8px;padding:14px 16px;border-radius:14px;background:rgba(0,100,224,.07);font-size:14px;color:#1c1e21">You scored well above the class mean (40.5%), so your grade counts as 84.5% here instead of 83.1%. Missed material still goes to What to study.</div>
+</section>
+
+<div style="display:flex;flex-direction:column;gap:20px">
+<section aria-labelledby="h-study" class="glass" style="padding:24px;display:flex;flex-direction:column;gap:14px">
+<h2 id="h-study" class="h2">What to study</h2>
+<div class="well" style="padding:16px;display:flex;flex-direction:column;gap:8px">
+<span style="font-size:16px;font-weight:600;color:#0a1317">p-values and conclusions</span>
+<blockquote style="margin:0;font-size:14px;color:#444950">“You concluded ‘accept H0’ and misread the p-value in Q4.”<span style="display:block;font-size:13px;color:#5d6c7b;margin-top:4px">Prof. Lee · Quiz 3 feedback</span></blockquote>
+<span style="font-size:14px;color:#1c1e21">In your plan: <strong>Mon Dec 7, 10 am · 1.5 h focus block</strong></span>
+</div>
+<div class="well" style="padding:16px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:16px;font-weight:600;color:#0a1317">Keep doing: setting up hypotheses</span>
+<span style="font-size:14px;color:#444950">“Good setup of H0 and Ha.” No extra time planned.</span>
+</div>
+</section>
+<section aria-labelledby="h-up" class="glass" style="padding:24px 16px 12px;display:flex;flex-direction:column;gap:2px">
+<h2 id="h-up" class="h2" style="padding:0 8px 8px">Coming up</h2>
+<div class="row" style="padding:10px 8px;display:flex;flex-direction:column;gap:2px"><span style="display:flex;justify-content:space-between;gap:8px"><span style="font-size:15px;font-weight:600;color:#0a1317">Midterm 2</span><span class="num" style="font-size:14px">Fri Dec 11, 11 am</span></span><span class="sub">From announcement: “…moving from Wednesday Dec 9 to Friday, December 11…”</span></div>
+<div class="row" style="padding:10px 8px;display:flex;flex-direction:column;gap:2px"><span style="display:flex;justify-content:space-between;gap:8px"><span style="font-size:15px;font-weight:600;color:#0a1317">Final exam</span><span class="num" style="font-size:14px">Wed Dec 16</span></span><span class="sub">From syllabus, page 3</span></div>
+</section>
+</div>
+</div>
+
+<section aria-labelledby="h-conf" class="glass" style="padding:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px;align-items:center">
+<div style="display:flex;flex-direction:column;gap:6px"><h2 id="h-conf" class="h2">How sure do you feel about STAT 301?</h2><p style="margin:0;font-size:15px;color:#444950">Your answer changes how early Runway starts your prep. It never changes your grade.</p></div>
+<div style="display:flex;flex-direction:column;gap:12px">
+<label for="conf" style="display:flex;justify-content:space-between;font-size:14px;color:#444950"><span>Not sure</span><span style="font-weight:700;color:#0a1317">You: <span class="num">0.85</span></span><span>Very sure</span></label>
+<input id="conf" type="range" min="0" max="100" step="1" value="85" style="width:100%;accent-color:#0a1317;height:28px">
+<p class="num" style="margin:0;font-size:15px;color:#1c1e21">Runway thinks <strong>0.75</strong>. You said <strong>0.85</strong>. Planning uses <strong>0.80</strong>.</p>
+</div>
+</section>
+</div>
+</div>
+
+
+
+
+</body></html>

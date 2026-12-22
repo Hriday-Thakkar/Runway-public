@@ -1,0 +1,22 @@
+pydantic==2.14.4
+google-genai==3.6.1
+SQLAlchemy==2.1.9
+PyMySQL==1.2.4
+# PyMySQL needs this to sign in to MySQL 8 (caching_sha2_password).
+cryptography==51.0.0
+redis==8.2.0
+rq==3.0.1
+fastapi==0.165.0
+uvicorn==0.55.0
+# Used by FastAPI's test client.
+httpx2==2.17.0
+alembic==1.20.1
+argon2-cffi==25.1.0
+# FastAPI pulls this in; 1.46.0 breaks FastAPI's telemetry (every request returns 500). Unpin when FastAPI supports it.
+opentelemetry-api==1.45.3
+# Syllabus files (A6, docs/canvas-ingest-spec.md 3.6): the text of a PDF or a Word file. Pure
+# Python except lxml, which python-docx needs; both read untrusted files, so the size, page and
+# unzip limits are in app/ingest/filetext.py.
+pypdf==7.3.0
+python-docx==1.2.0
+lxml==6.2.1

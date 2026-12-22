@@ -1,0 +1,158 @@
+<!doctype html>
+<!-- Runway mock-up: student/04b-week-at-a-glance. Static snapshot of the approved design. Reference only: rebuild as components using DESIGN.md. -->
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>Week at a glance · Runway</title>
+
+<style>
+body{margin:0;background:#eef2f6}
+a{color:#0064e0;text-decoration:none}a:hover{color:#0457cb}
+.num{font-variant-numeric:tabular-nums}
+.glass{background:rgba(255,255,255,.64);-webkit-backdrop-filter:blur(28px) saturate(170%);backdrop-filter:blur(28px) saturate(170%);border:1px solid rgba(255,255,255,.75);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 0 0 1px rgba(10,19,23,.05),0 12px 32px -14px rgba(10,19,23,.14);border-radius:24px}
+.pill{box-sizing:border-box;min-height:44px;padding:0 22px;border-radius:100px;font-family:inherit;font-size:14px;font-weight:700;letter-spacing:-.14px;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;white-space:nowrap;transition:transform 120ms ease,background-color 160ms ease,border-color 160ms ease;text-decoration:none}
+.pill:active{transform:scale(.97)}
+.pill:focus-visible,.tab:focus-visible,.iconbtn:focus-visible,.chk:focus-visible{outline:2px solid #1876f2;outline-offset:3px}
+.sm{min-height:36px;padding:0 16px;font-size:13px}
+.p-ink{background:#0a1317;color:#ffffff;border:2px solid #0a1317}.p-ink:hover{color:#ffffff}.p-ink:active{background:#444950;border-color:#444950}
+.p-ghost{background:rgba(255,255,255,.55);color:#0a1317;border:2px solid rgba(10,19,23,.12)}.p-ghost:hover{border-color:rgba(10,19,23,.26);color:#0a1317}
+.p-link{background:transparent;color:#0064e0;border:2px solid transparent;padding:0 12px}
+.p-blue{background:#0064e0;color:#ffffff;border:2px solid #0064e0}.p-blue:hover{color:#ffffff}.p-blue:active{background:#0457cb}
+.p-dis{background:#dee3e9;color:#5d6c7b;border:2px solid #dee3e9;cursor:default}
+.tab{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:100px;font-size:14px;font-weight:700;letter-spacing:-.14px;color:#1c1e21;transition:background-color 160ms ease}
+.tab:hover{background:rgba(10,19,23,.05);color:#1c1e21}
+.iconbtn{position:relative;width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,.6);border:1px solid rgba(10,19,23,.08);color:#1c1e21;cursor:pointer;transition:transform 120ms ease;box-sizing:border-box}
+.iconbtn:active{transform:scale(.94)}
+.badge{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 11px;border-radius:100px;font-size:12px;font-weight:700;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;flex:none;display:inline-block}
+.row{transition:background-color 140ms ease;border-radius:16px}.row:hover{background:rgba(255,255,255,.65)}
+.cap{font-size:12px;font-weight:700;color:#5d6c7b;letter-spacing:.02em}
+.h2{margin:0;font-size:22px;line-height:1.3;font-weight:600;letter-spacing:-.4px;color:#0a1317}
+.sub{font-size:14px;color:#5d6c7b}
+.well{background:rgba(255,255,255,.7);border:1px solid rgba(10,19,23,.06);border-radius:16px}
+.chk{width:24px;height:24px;border-radius:50%;border:2px solid #b8c0c9;background:#ffffff;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex:none;padding:0;transition:background-color 140ms ease,border-color 140ms ease,transform 120ms ease}
+.chk:active{transform:scale(.9)}
+.tog{width:44px;height:26px;border-radius:100px;border:0;padding:3px;box-sizing:border-box;display:inline-flex;cursor:pointer;transition:background-color 160ms ease;flex:none}
+.knob{width:20px;height:20px;border-radius:50%;background:#ffffff;box-shadow:0 1px 3px rgba(10,19,23,.25);transition:transform 160ms ease}
+@media (prefers-reduced-motion:reduce){.pill,.tab,.iconbtn,.chk,.tog,.knob,.row{transition:none}}
+</style></head>
+<body>
+
+
+<div style="width:100%;min-height:100%;box-sizing:border-box;color:#1c1e21;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;letter-spacing:-.16px;-webkit-font-smoothing:antialiased;background-color:#eef2f6;background-image:radial-gradient(55% 45% at 8% 0%,#dce6f4 0%,rgba(238,242,246,0) 70%),radial-gradient(45% 40% at 96% 12%,#e2eee8 0%,rgba(238,242,246,0) 70%),radial-gradient(55% 45% at 70% 100%,#e8e5f2 0%,rgba(238,242,246,0) 70%)">
+<div style="max-width:1280px;margin:0 auto;padding:20px 40px 72px;box-sizing:border-box;display:flex;flex-direction:column;gap:28px">
+<nav aria-label="Main" class="glass" style="border-radius:100px;display:flex;align-items:center;gap:6px;padding:8px 8px 8px 20px;flex-wrap:wrap">
+<span style="display:inline-flex;align-items:center;gap:10px;margin-right:12px"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="13" fill="#0a1317"></circle><path d="M13 6.5v13" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2.2 2.6"></path><circle cx="8.5" cy="16" r="1.4" fill="#ffffff"></circle><circle cx="17.5" cy="16" r="1.4" fill="#ffffff"></circle><circle cx="8.5" cy="10.5" r="1.4" fill="#ffffff" opacity=".55"></circle><circle cx="17.5" cy="10.5" r="1.4" fill="#ffffff" opacity=".55"></circle></svg><span style="font-size:17px;font-weight:700;letter-spacing:-.3px">Runway</span></span>
+<a class="tab" href="#">Home</a><a class="tab" href="#" aria-current="page" style="background:#0a1317;color:#ffffff">Plan</a><a class="tab" href="#">Classes</a><a class="tab" href="#">Study Buddy</a><span style="flex:1"></span><span style="display:inline-flex;align-items:center;gap:6px;font-size:14px;color:#5d6c7b;margin-right:4px"><span style="color:#31a24c;display:inline-flex"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7.4 2.6 2.6L11 4.5"></path></svg></span>Synced 12 min ago</span>
+<a href="#" class="iconbtn" aria-label="Notifications, 2 need you"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 2.5a4.5 4.5 0 0 0-4.5 4.5v3.3L3 12.5h12l-1.5-2.2V7A4.5 4.5 0 0 0 9 2.5ZM7.3 15a1.8 1.8 0 0 0 3.4 0"></path></svg><span class="num" style="position:absolute;top:-2px;right:-2px;min-width:20px;height:20px;padding:0 5px;box-sizing:border-box;border-radius:100px;background:#e41e3f;color:#ffffff;font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;border:2px solid #ffffff">2</span></a>
+<a href="#" aria-label="Settings, Maya Okafor" style="width:44px;height:44px;border-radius:50%;background:#dee3e9;color:#0a1317;display:inline-flex;align-items:center;justify-content:center;font-size:14px;font-weight:700">MO</a>
+</nav>
+<header style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;padding:12px 8px 0">
+<div style="display:flex;flex-direction:column;gap:4px;max-width:720px">
+<span style="font-size:14px;font-weight:700;color:#5d6c7b">Week at a glance · Dec 7 – Dec 13</span>
+<h1 style="margin:0;font-size:36px;line-height:1.2;font-weight:600;letter-spacing:-.7px;color:#0a1317">Heavy week: 6 things overlap on Thu</h1>
+<p style="margin:0;font-size:16px;color:#444950">Two midterms and a project land Tue–Fri, and finals prep starts underneath them. Runway staggers the starts so no day carries everything.</p>
+</div>
+<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+<span class="glass" style="display:inline-flex;padding:4px;border-radius:100px;gap:2px"><a href="#" class="tab">Day by day</a><span class="tab" aria-current="page" style="background:#0a1317;color:#ffffff">At a glance</span></span>
+<span class="glass" role="tablist" aria-label="Week" style="display:inline-flex;padding:4px;border-radius:100px;gap:2px"><button type="button" role="tab" class="tab" aria-selected="false" style="border:0;font-family:inherit;cursor:pointer;background:transparent;color:#1c1e21">Nov 30</button><button type="button" role="tab" class="tab" aria-selected="true" style="border:0;font-family:inherit;cursor:pointer;background:#0a1317;color:#ffffff">Dec 7</button><button type="button" role="tab" class="tab" aria-selected="false" style="border:0;font-family:inherit;cursor:pointer;background:transparent;color:#1c1e21">Dec 14</button></span>
+</div>
+</header>
+
+<section aria-label="Confidence by class" class="glass" style="padding:16px 20px;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center">
+<span style="font-size:14px;color:#444950;margin-right:4px"><strong style="color:#0a1317">Lower confidence starts prep earlier.</strong> Select a class to try another level.</span>
+
+<button type="button" aria-label="STAT confidence On track. Select to change." class="pill sm" style="background:rgba(255,255,255,.55);color:#0a1317;border:2px solid rgba(10,19,23,.12)"><span style="width:8px;height:8px;border-radius:50%;background:#0064e0"></span>STAT · On track</button>
+
+<button type="button" aria-label="ENGL confidence Needs attention. Select to change." class="pill sm" style="background:rgba(255,255,255,.55);color:#0a1317;border:2px solid rgba(10,19,23,.12)"><span style="width:8px;height:8px;border-radius:50%;background:#a121ce"></span>ENGL · Needs attention</button>
+
+<button type="button" aria-label="MATH confidence Strong. Select to change." class="pill sm" style="background:rgba(255,255,255,.55);color:#0a1317;border:2px solid rgba(10,19,23,.12)"><span style="width:8px;height:8px;border-radius:50%;background:#31a24c"></span>MATH · Strong</button>
+
+<button type="button" aria-label="CS confidence On track. Select to change." class="pill sm" style="background:rgba(255,255,255,.55);color:#0a1317;border:2px solid rgba(10,19,23,.12)"><span style="width:8px;height:8px;border-radius:50%;background:#5d6c7b"></span>COMP SCI · On track</button>
+
+<button type="button" aria-label="ECON confidence On track. Select to change." class="pill sm" style="background:rgba(255,255,255,.55);color:#0a1317;border:2px solid rgba(10,19,23,.12)"><span style="width:8px;height:8px;border-radius:50%;background:#f2a918"></span>ECON · On track</button>
+
+
+</section>
+
+<section aria-labelledby="h-gl" class="glass" style="padding:20px 20px 24px;overflow-x:auto">
+<h2 id="h-gl" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Prep windows and due dates</h2>
+<div style="min-width:1040px;display:flex;flex-direction:column">
+<div style="display:grid;grid-template-columns:230px minmax(0,1fr);gap:16px;align-items:end;padding-bottom:10px;border-bottom:1px solid rgba(10,19,23,.1)">
+<span class="cap">PREP WINDOW</span>
+<div style="display:grid;grid-template-columns:repeat(7,minmax(0,1fr))"><span style="text-align:center;font-size:14px;font-weight:700;padding:4px 0;border-radius:100px;margin:0 8px;color:#0a1317">Mon 7</span><span style="text-align:center;font-size:14px;font-weight:700;padding:4px 0;border-radius:100px;margin:0 8px;color:#0a1317">Tue 8</span><span style="text-align:center;font-size:14px;font-weight:700;padding:4px 0;border-radius:100px;margin:0 8px;color:#0a1317">Wed 9</span><span style="text-align:center;font-size:14px;font-weight:700;padding:4px 0;border-radius:100px;margin:0 8px;color:#0a1317">Thu 10</span><span style="text-align:center;font-size:14px;font-weight:700;padding:4px 0;border-radius:100px;margin:0 8px;color:#0a1317">Fri 11</span><span style="text-align:center;font-size:14px;font-weight:700;padding:4px 0;border-radius:100px;margin:0 8px;color:#0a1317">Sat 12</span><span style="text-align:center;font-size:14px;font-weight:700;padding:4px 0;border-radius:100px;margin:0 8px;color:#0a1317">Sun 13</span></div>
+</div>
+
+<div style="display:grid;grid-template-columns:230px minmax(0,1fr);gap:16px;align-items:center;padding:8px 0;border-bottom:1px solid rgba(10,19,23,.05)">
+<span style="display:flex;flex-direction:column;line-height:1.3;min-width:0"><span style="display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:#0a1317"><span style="width:8px;height:8px;border-radius:50%;flex:none;background:#5d6c7b"></span>COMP SCI 400 Project P5</span><span style="font-size:13px;color:#5d6c7b;padding-left:16px">On track · starts 4 days ahead, Fri Dec 4</span></span>
+<div style="position:relative;height:52px;background-image:linear-gradient(to right,rgba(10,19,23,.05) 1px,transparent 1px);background-size:calc(100% / 7) 100%">
+<div style="position:absolute;top:6px;bottom:6px;left:calc(0% + 3px);width:calc(14.285714285714285% - 6px);border-radius:12px;background:#5d6c7b1f;border:1.5px solid #5d6c7b80;display:flex;align-items:center;gap:8px;padding:0 12px;box-sizing:border-box;font-size:13px;font-weight:600;color:#0a1317;overflow:hidden;transition:left 300ms ease,width 300ms ease"><span style="font-size:12px;color:#5d6c7b;white-space:nowrap;flex:none">← since Fri</span><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">COMP SCI 400 Project P5 prep</span><span style="display:none"></span></div>
+<div style="position:absolute;top:4px;bottom:4px;left:calc(14.285714285714285% + 3px);width:calc(14.285714285714286% - 6px);border-radius:12px;background:#5d6c7b;color:#ffffff;display:flex;flex-direction:column;justify-content:center;padding:0 10px;box-sizing:border-box;font-size:13px;line-height:1.2;box-shadow:0 4px 12px -6px #5d6c7b"><span style="font-weight:700">P5 due</span><span style="font-size:12px;opacity:.85">10 pm</span></div>
+</div>
+</div>
+
+<div style="display:grid;grid-template-columns:230px minmax(0,1fr);gap:16px;align-items:center;padding:8px 0;border-bottom:1px solid rgba(10,19,23,.05)">
+<span style="display:flex;flex-direction:column;line-height:1.3;min-width:0"><span style="display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:#0a1317"><span style="width:8px;height:8px;border-radius:50%;flex:none;background:#31a24c"></span>MATH 340 Midterm 2</span><span style="font-size:13px;color:#5d6c7b;padding-left:16px">Strong · starts 3 days ahead, Mon Dec 7</span></span>
+<div style="position:relative;height:52px;background-image:linear-gradient(to right,rgba(10,19,23,.05) 1px,transparent 1px);background-size:calc(100% / 7) 100%">
+<div style="position:absolute;top:6px;bottom:6px;left:calc(0% + 3px);width:calc(42.857142857142854% - 6px);border-radius:12px;background:#31a24c1f;border:1.5px solid #31a24c80;display:flex;align-items:center;gap:8px;padding:0 12px;box-sizing:border-box;font-size:13px;font-weight:600;color:#0a1317;overflow:hidden;transition:left 300ms ease,width 300ms ease"><span style="display:none"></span><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">MATH 340 Midterm 2 prep</span><span style="display:none"></span></div>
+<div style="position:absolute;top:4px;bottom:4px;left:calc(42.857142857142854% + 3px);width:calc(14.285714285714286% - 6px);border-radius:12px;background:#31a24c;color:#ffffff;display:flex;flex-direction:column;justify-content:center;padding:0 10px;box-sizing:border-box;font-size:13px;line-height:1.2;box-shadow:0 4px 12px -6px #31a24c"><span style="font-weight:700">MATH midterm</span><span style="font-size:12px;opacity:.85">7:15 pm</span></div>
+</div>
+</div>
+
+<div style="display:grid;grid-template-columns:230px minmax(0,1fr);gap:16px;align-items:center;padding:8px 0;border-bottom:1px solid rgba(10,19,23,.05)">
+<span style="display:flex;flex-direction:column;line-height:1.3;min-width:0"><span style="display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:#0a1317"><span style="width:8px;height:8px;border-radius:50%;flex:none;background:#0064e0"></span>STAT 301 Midterm 2</span><span style="font-size:13px;color:#5d6c7b;padding-left:16px">On track · starts 5 days ahead, Sun Dec 6</span></span>
+<div style="position:relative;height:52px;background-image:linear-gradient(to right,rgba(10,19,23,.05) 1px,transparent 1px);background-size:calc(100% / 7) 100%">
+<div style="position:absolute;top:6px;bottom:6px;left:calc(0% + 3px);width:calc(57.14285714285714% - 6px);border-radius:12px;background:#0064e01f;border:1.5px solid #0064e080;display:flex;align-items:center;gap:8px;padding:0 12px;box-sizing:border-box;font-size:13px;font-weight:600;color:#0a1317;overflow:hidden;transition:left 300ms ease,width 300ms ease"><span style="font-size:12px;color:#5d6c7b;white-space:nowrap;flex:none">← since Sun</span><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">STAT 301 Midterm 2 prep</span><span style="display:none"></span></div>
+<div style="position:absolute;top:4px;bottom:4px;left:calc(57.14285714285714% + 3px);width:calc(14.285714285714286% - 6px);border-radius:12px;background:#0064e0;color:#ffffff;display:flex;flex-direction:column;justify-content:center;padding:0 10px;box-sizing:border-box;font-size:13px;line-height:1.2;box-shadow:0 4px 12px -6px #0064e0"><span style="font-weight:700">STAT midterm</span><span style="font-size:12px;opacity:.85">11 am</span></div>
+</div>
+</div>
+
+<div style="display:grid;grid-template-columns:230px minmax(0,1fr);gap:16px;align-items:center;padding:8px 0;border-bottom:1px solid rgba(10,19,23,.05)">
+<span style="display:flex;flex-direction:column;line-height:1.3;min-width:0"><span style="display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:#0a1317"><span style="width:8px;height:8px;border-radius:50%;flex:none;background:#31a24c"></span>MATH 340 Final</span><span style="font-size:13px;color:#5d6c7b;padding-left:16px">Strong · starts 5 days ahead, Thu Dec 10</span></span>
+<div style="position:relative;height:52px;background-image:linear-gradient(to right,rgba(10,19,23,.05) 1px,transparent 1px);background-size:calc(100% / 7) 100%">
+<div style="position:absolute;top:6px;bottom:6px;left:calc(42.857142857142854% + 3px);width:calc(57.142857142857146% - 6px);border-radius:12px;background:#31a24c1f;border:1.5px solid #31a24c80;display:flex;align-items:center;gap:8px;padding:0 12px;box-sizing:border-box;font-size:13px;font-weight:600;color:#0a1317;overflow:hidden;transition:left 300ms ease,width 300ms ease"><span style="display:none"></span><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">MATH 340 Final prep</span><span style="margin-left:auto;font-size:12px;color:#5d6c7b;white-space:nowrap;flex:none">due Tue Dec 15 →</span></div>
+
+</div>
+</div>
+
+<div style="display:grid;grid-template-columns:230px minmax(0,1fr);gap:16px;align-items:center;padding:8px 0;border-bottom:1px solid rgba(10,19,23,.05)">
+<span style="display:flex;flex-direction:column;line-height:1.3;min-width:0"><span style="display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:#0a1317"><span style="width:8px;height:8px;border-radius:50%;flex:none;background:#0064e0"></span>STAT 301 Final</span><span style="font-size:13px;color:#5d6c7b;padding-left:16px">On track · starts 7 days ahead, Wed Dec 9</span></span>
+<div style="position:relative;height:52px;background-image:linear-gradient(to right,rgba(10,19,23,.05) 1px,transparent 1px);background-size:calc(100% / 7) 100%">
+<div style="position:absolute;top:6px;bottom:6px;left:calc(28.57142857142857% + 3px);width:calc(71.42857142857143% - 6px);border-radius:12px;background:#0064e01f;border:1.5px solid #0064e080;display:flex;align-items:center;gap:8px;padding:0 12px;box-sizing:border-box;font-size:13px;font-weight:600;color:#0a1317;overflow:hidden;transition:left 300ms ease,width 300ms ease"><span style="display:none"></span><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">STAT 301 Final prep</span><span style="margin-left:auto;font-size:12px;color:#5d6c7b;white-space:nowrap;flex:none">due Wed Dec 16 →</span></div>
+
+</div>
+</div>
+
+<div style="display:grid;grid-template-columns:230px minmax(0,1fr);gap:16px;align-items:center;padding:8px 0;border-bottom:1px solid rgba(10,19,23,.05)">
+<span style="display:flex;flex-direction:column;line-height:1.3;min-width:0"><span style="display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:#0a1317"><span style="width:8px;height:8px;border-radius:50%;flex:none;background:#f2a918"></span>ECON 101 Final</span><span style="font-size:13px;color:#5d6c7b;padding-left:16px">On track · starts 7 days ahead, Thu Dec 10</span></span>
+<div style="position:relative;height:52px;background-image:linear-gradient(to right,rgba(10,19,23,.05) 1px,transparent 1px);background-size:calc(100% / 7) 100%">
+<div style="position:absolute;top:6px;bottom:6px;left:calc(42.857142857142854% + 3px);width:calc(57.142857142857146% - 6px);border-radius:12px;background:#f2a9181f;border:1.5px solid #f2a91880;display:flex;align-items:center;gap:8px;padding:0 12px;box-sizing:border-box;font-size:13px;font-weight:600;color:#0a1317;overflow:hidden;transition:left 300ms ease,width 300ms ease"><span style="display:none"></span><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">ECON 101 Final prep</span><span style="margin-left:auto;font-size:12px;color:#5d6c7b;white-space:nowrap;flex:none">due Thu Dec 17 →</span></div>
+
+</div>
+</div>
+
+<div style="display:grid;grid-template-columns:230px minmax(0,1fr);gap:16px;align-items:center;padding:8px 0;border-bottom:1px solid rgba(10,19,23,.05)">
+<span style="display:flex;flex-direction:column;line-height:1.3;min-width:0"><span style="display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:#0a1317"><span style="width:8px;height:8px;border-radius:50%;flex:none;background:#a121ce"></span>ENGL 201 Portfolio</span><span style="font-size:13px;color:#5d6c7b;padding-left:16px">Needs attention · starts 9 days ahead, Wed Dec 9</span></span>
+<div style="position:relative;height:52px;background-image:linear-gradient(to right,rgba(10,19,23,.05) 1px,transparent 1px);background-size:calc(100% / 7) 100%">
+<div style="position:absolute;top:6px;bottom:6px;left:calc(28.57142857142857% + 3px);width:calc(71.42857142857143% - 6px);border-radius:12px;background:#a121ce1f;border:1.5px solid #a121ce80;display:flex;align-items:center;gap:8px;padding:0 12px;box-sizing:border-box;font-size:13px;font-weight:600;color:#0a1317;overflow:hidden;transition:left 300ms ease,width 300ms ease"><span style="display:none"></span><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">ENGL 201 Portfolio prep</span><span style="margin-left:auto;font-size:12px;color:#5d6c7b;white-space:nowrap;flex:none">due Fri Dec 18 →</span></div>
+
+</div>
+</div>
+
+<div style="display:grid;grid-template-columns:230px minmax(0,1fr);gap:16px;align-items:center;padding:10px 0;border-bottom:1px solid rgba(10,19,23,.1)">
+<span style="display:flex;flex-direction:column;line-height:1.3"><span style="font-size:15px;font-weight:600;color:#0a1317">Your calendar</span><span style="font-size:13px;color:#5d6c7b">Runway plans around these</span></span>
+<div style="position:relative;height:40px"><span style="position:absolute;top:6px;bottom:6px;left:calc(14.285714285714285% + 3px);width:calc(14.285714285714286% - 6px);border-radius:10px;border:1px dashed #b9c4d1;background-color:rgba(222,227,233,.5);display:flex;align-items:center;justify-content:center;font-size:12px;color:#5d6c7b;white-space:nowrap;overflow:hidden">Shift 5–9 pm</span><span style="position:absolute;top:6px;bottom:6px;left:calc(42.857142857142854% + 3px);width:calc(14.285714285714286% - 6px);border-radius:10px;border:1px dashed #b9c4d1;background-color:rgba(222,227,233,.5);display:flex;align-items:center;justify-content:center;font-size:12px;color:#5d6c7b;white-space:nowrap;overflow:hidden">Shift 5–9 pm</span></div>
+</div>
+<div style="display:grid;grid-template-columns:230px minmax(0,1fr);gap:16px;align-items:end;padding-top:14px">
+<span style="display:flex;flex-direction:column;line-height:1.3"><span style="font-size:15px;font-weight:600;color:#0a1317">Overlap</span><span style="font-size:13px;color:#5d6c7b">Things running at once</span></span>
+<div style="display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;align-items:end;height:96px"><div style="display:flex;flex-direction:column;align-items:center;gap:6px;justify-content:flex-end;height:100%"><span style="font-size:12px;font-weight:700;color:#5d6c7b">Busy</span><span style="width:100%;max-width:56px;border-radius:10px;height:27px;background:#5d6c7b;transition:height 300ms ease"></span><span class="num" style="font-size:12px;color:#5d6c7b">3 at once</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:6px;justify-content:flex-end;height:100%"><span style="font-size:12px;font-weight:700;color:#5d6c7b">Busy</span><span style="width:100%;max-width:56px;border-radius:10px;height:27px;background:#5d6c7b;transition:height 300ms ease"></span><span class="num" style="font-size:12px;color:#5d6c7b">3 at once</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:6px;justify-content:flex-end;height:100%"><span style="font-size:12px;font-weight:700;color:#5d6c7b">Busy</span><span style="width:100%;max-width:56px;border-radius:10px;height:36px;background:#5d6c7b;transition:height 300ms ease"></span><span class="num" style="font-size:12px;color:#5d6c7b">4 at once</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:6px;justify-content:flex-end;height:100%"><span style="font-size:12px;font-weight:700;color:#b3112e">Overlap</span><span style="width:100%;max-width:56px;border-radius:10px;height:54px;background:#e41e3f;transition:height 300ms ease"></span><span class="num" style="font-size:12px;color:#5d6c7b">6 at once</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:6px;justify-content:flex-end;height:100%"><span style="font-size:12px;font-weight:700;color:#b3112e">Overlap</span><span style="width:100%;max-width:56px;border-radius:10px;height:45px;background:#e41e3f;transition:height 300ms ease"></span><span class="num" style="font-size:12px;color:#5d6c7b">5 at once</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:6px;justify-content:flex-end;height:100%"><span style="font-size:12px;font-weight:700;color:#5d6c7b">Busy</span><span style="width:100%;max-width:56px;border-radius:10px;height:36px;background:#5d6c7b;transition:height 300ms ease"></span><span class="num" style="font-size:12px;color:#5d6c7b">4 at once</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:6px;justify-content:flex-end;height:100%"><span style="font-size:12px;font-weight:700;color:#5d6c7b">Busy</span><span style="width:100%;max-width:56px;border-radius:10px;height:36px;background:#5d6c7b;transition:height 300ms ease"></span><span class="num" style="font-size:12px;color:#5d6c7b">4 at once</span></div></div>
+</div>
+</div>
+</section>
+<p style="margin:0;padding:0 8px;font-size:14px;color:#5d6c7b">Bars are prep windows, not hours. Solid tiles are due dates. Select any bar in Day by day to see its study blocks.</p>
+</div>
+</div>
+
+
+
+
+</body></html>

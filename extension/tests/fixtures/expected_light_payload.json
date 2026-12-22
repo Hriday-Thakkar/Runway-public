@@ -1,0 +1,115 @@
+{
+  "canvasHost": "canvas.example.edu",
+  "capturedAt": "2026-12-05T18:00:00.000Z",
+  "courses": [
+    {
+      "id": 4411,
+      "name": "STAT 301: Intro to Statistical Methods"
+    },
+    {
+      "id": 4412,
+      "name": "ENGL 201: Writing About Places"
+    }
+  ],
+  "announcements": [
+    {
+      "courseId": 4411,
+      "id": 301,
+      "title": "Midterm 2 moved",
+      "postedAt": "2026-11-30T15:02:00Z",
+      "postedAtSource": "posted_at",
+      "createdAt": "2026-11-30T15:01:00Z",
+      "delayedPostAt": null,
+      "authorId": "1001",
+      "authorName": "Dana Lee",
+      "isSectionSpecific": false,
+      "attachments": [
+        {
+          "id": "55",
+          "displayName": "Exam info.pdf",
+          "contentType": "application/pdf"
+        }
+      ],
+      "hasImages": true,
+      "links": [
+        {
+          "url": "https://example.org/stat-site",
+          "kind": "course_site"
+        }
+      ],
+      "body": "<p>Midterm 2 is now on <strong>Thu Dec 10</strong>. <img src=\"/x.png\"> See <a href=\"https://example.org/stat-site\">the course site</a>.</p>"
+    },
+    {
+      "courseId": 4411,
+      "id": 302,
+      "title": "Delayed post with no author",
+      "postedAt": "2026-12-01T14:00:00Z",
+      "postedAtSource": "delayed_post_at",
+      "createdAt": "2026-11-28T10:00:00Z",
+      "delayedPostAt": "2026-12-01T14:00:00Z",
+      "authorId": null,
+      "authorName": null,
+      "isSectionSpecific": true,
+      "attachments": [],
+      "hasImages": false,
+      "links": [],
+      "body": "<p>Quiz 9 opens tonight.</p>"
+    },
+    {
+      "courseId": 4412,
+      "id": 7100,
+      "title": "Reading for week 10",
+      "postedAt": "2026-11-10T15:00:00Z",
+      "postedAtSource": "posted_at",
+      "createdAt": "2026-11-10T14:58:00Z",
+      "delayedPostAt": null,
+      "authorId": "2001",
+      "authorName": "Sam Ortiz",
+      "isSectionSpecific": false,
+      "attachments": [],
+      "hasImages": false,
+      "links": [],
+      "body": "<p>Read chapter 4 before class.</p>"
+    },
+    {
+      "courseId": 4412,
+      "id": 7101,
+      "title": "Reading for week 11",
+      "postedAt": "2026-11-11T15:00:00Z",
+      "postedAtSource": "posted_at",
+      "createdAt": "2026-11-11T14:58:00Z",
+      "delayedPostAt": null,
+      "authorId": "2001",
+      "authorName": "Sam Ortiz",
+      "isSectionSpecific": false,
+      "attachments": [],
+      "hasImages": false,
+      "links": [],
+      "body": "<p>Read chapter 5 before class.</p>"
+    },
+    {
+      "courseId": 4412,
+      "id": 7102,
+      "title": "Reading for week 12",
+      "postedAt": "2026-11-12T15:00:00Z",
+      "postedAtSource": "posted_at",
+      "createdAt": "2026-11-12T14:58:00Z",
+      "delayedPostAt": null,
+      "authorId": "2001",
+      "authorName": "Sam Ortiz",
+      "isSectionSpecific": false,
+      "attachments": [],
+      "hasImages": false,
+      "links": [],
+      "body": "<p>Read chapter 6 before class.</p>"
+    }
+  ],
+  "sourceErrors": [
+    {
+      "courseId": 4411,
+      "source": "announcements",
+      "status": null,
+      "reason": "no_posted_at"
+    }
+  ]
+}

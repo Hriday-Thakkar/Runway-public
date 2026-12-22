@@ -1,0 +1,134 @@
+# Local development: `docker compose up`, then the web app is on http://localhost:5173 and the
+# API on http://localhost:8000. No credentials are needed. Not for deployment.
+#
+# The database password comes from RUNWAY_DB_PASSWORD (set it in `.env` next to this file);
+# the fallback below is a placeholder for this local stack only, so `docker compose up` works
+# from a clean clone. MySQL is reachable only from the other containers. Real secrets belong
+# in the server's `.env`, never here.
+name: runway
+
+x-backend-environment: &backend-environment
+  MODEL_PROVIDER: ${MODEL_PROVIDER:-mock}
+  DATABASE_URL: mysql+pymysql://runway:${RUNWAY_DB_PASSWORD:-runway-local-only}@mysql:3306/runway?charset=utf8mb4
+  REDIS_URL: redis://redis:6379/0
+  RUNWAY_QUEUE: redis
+  # The local stack is plain HTTP, where some browsers drop Secure cookies. Never set this when
+  # deploying.
+  RUNWAY_COOKIE_SECURE: "false"
+  # No value here means: passed through only if you have set it.
+  GOOGLE_CLOUD_PROJECT:
+  GOOGLE_CLOUD_LOCATION:
+  LLM_MODEL_EXTRACT:
+  LLM_MODEL_AGENT:
+  LLM_MODEL_CHAT:
+  EMBED_MODEL:
+  EMBED_DIMENSIONS:
+  LLM_TIMEOUT_S:
+  LLM_RETRY_DELAY_S:
+
+# `api` builds the backend image; `worker` and `scheduler` run the same one.
+x-backend: &backend
+  image: runway-backend
+  environment: *backend-environment
+  restart: unless-stopped
+
+x-needs-data: &needs-data
+  mysql:
+    condition: service_healthy
+  redis:
+    condition: service_healthy
+
+services:
+  mysql:
+    image: mysql:8
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: runway
+      MYSQL_USER: runway
+      MYSQL_PASSWORD: ${RUNWAY_DB_PASSWORD:-runway-local-only}
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      # Over TCP on purpose: while MySQL first sets itself up it does not listen there yet.
+      test:
+        - CMD-SHELL
+        - MYSQL_PWD="$$MYSQL_PASSWORD" mysql -h 127.0.0.1 -u "$$MYSQL_USER" -e "SELECT 1"
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    healthcheck:
+      test: [CMD, redis-cli, ping]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    <<: *backend
+    build: ./backend
+    # Create or update the tables before serving, so a clean clone works with no extra step.
+    # Only `api` migrates; if it fails, the API does not start.
+    command:
+      - sh
+      - -c
+      - alembic upgrade head && exec uvicorn app.main:create_app --factory --host 0.0.0.0 --port 8000
+    depends_on: *needs-data
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      # The demo data, read by scripts/seed_demo.py. It is outside the image's build folder.
+      - ./design/data:/design/data:ro
+      # The latest evaluation run, read by the admin console (GET /api/admin/evals).
+      - ./eval:/eval:ro
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen("http://127.0.0.1:8000/health", timeout=12)
+      interval: 10s
+      timeout: 15s
+      retries: 3
+      # Includes the time the migrations take.
+      start_period: 30s
+
+  worker:
+    <<: *backend
+    pull_policy: never
+    command: [sh, -c, 'exec rq worker runway --url "$$REDIS_URL"']
+    depends_on: *needs-data
+
+  scheduler:
+    <<: *backend
+    pull_policy: never
+    command: [python, -m, app.workers.scheduler]
+
+  web:
+    build:
+      # The repo root, because the frontend imports from design/ (see .dockerignore).
+      context: .
+      dockerfile_inline: |
+        FROM node:22-slim
+        RUN mkdir /repo && chown node:node /repo
+        USER node
+        WORKDIR /repo/frontend
+        COPY --chown=node:node frontend/package.json frontend/package-lock.json ./
+        RUN npm ci --no-audit --no-fund
+        COPY --chown=node:node design ../design
+        COPY --chown=node:node frontend ./
+        CMD ["npm", "run", "dev", "--", "--host", "0.0.0.0"]
+    restart: unless-stopped
+    environment:
+      # Where the dev server forwards `/api` (frontend/vite.config.ts). Inside compose the API
+      # is not on localhost.
+      VITE_API_TARGET: http://api:8000
+    ports:
+      - "127.0.0.1:5173:5173"
+
+volumes:
+  mysql-data:

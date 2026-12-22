@@ -1,0 +1,40 @@
+/* Tailwind CSS v4 theme for Runway. Import after `@import "tailwindcss";`
+   Gives utilities like bg-ink-deep, text-steel, rounded-card, shadow-glass, text-page-title. */
+@theme {
+  --color-backdrop:#eef2f6; --color-ink-deep:#0a1317; --color-ink:#1c1e21; --color-charcoal:#444950;
+  --color-steel:#5d6c7b; --color-stone:#8595a4; --color-hairline:#ced0d4; --color-hairline-soft:#dee3e9;
+  --color-primary:#0064e0; --color-primary-deep:#0457cb; --color-focus:#1876f2;
+  --color-warn:#e41e3f; --color-warn-text:#b3112e; --color-warn-tint:#fde8ec;
+  --color-info-tint:#e6f0fc; --color-attention:#f2a918; --color-attention-tint:#fdf1d6; --color-attention-text:#7a4f00;
+  --color-success:#31a24c; --color-success-tint:#e7f5ea; --color-success-text:#1e6b31;
+  --color-busy-light:#dee3e9; --color-busy-normal:#b9c4d1; --color-busy-heavy:#5d6c7b; --color-busy-crunch:#e41e3f;
+  --color-class-stat:#0064e0; --color-class-engl:#a121ce; --color-class-math:#31a24c; --color-class-cs:#5d6c7b; --color-class-econ:#f2a918;
+
+  --font-sans:-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  --font-mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+
+  --text-display:44px; --text-display--line-height:1.15; --text-display--letter-spacing:-0.9px; --text-display--font-weight:600;
+  --text-page-title:36px; --text-page-title--line-height:1.2; --text-page-title--letter-spacing:-0.7px; --text-page-title--font-weight:600;
+  --text-headline:26px; --text-headline--line-height:1.25; --text-headline--letter-spacing:-0.5px; --text-headline--font-weight:600;
+  --text-section:22px; --text-section--line-height:1.3; --text-section--letter-spacing:-0.4px; --text-section--font-weight:600;
+  --text-figure-xl:56px; --text-figure-lg:48px; --text-figure-md:40px;
+  --text-body-lg:18px; --text-body:16px; --text-body-sm:15px; --text-meta:14px; --text-label:13px; --text-caption:12px;
+
+  --radius-sm:8px; --radius-md:10px; --radius-lg:12px; --radius-xl:14px; --radius-well:16px; --radius-card:24px; --radius-pill:100px;
+
+  --shadow-glass:inset 0 1px 0 rgba(255,255,255,.95),0 0 0 1px rgba(10,19,23,.05),0 12px 32px -14px rgba(10,19,23,.14);
+  --shadow-tooltip:0 8px 24px rgba(10,19,23,.25);
+  --shadow-block:0 1px 2px rgba(10,19,23,.06);
+}
+@utility glass {
+  background: rgba(255,255,255,.64);
+  -webkit-backdrop-filter: blur(28px) saturate(170%);
+  backdrop-filter: blur(28px) saturate(170%);
+  border: 1px solid rgba(255,255,255,.75);
+  box-shadow: var(--shadow-glass);
+  border-radius: var(--radius-card);
+}
+@utility app-backdrop {
+  background-color:#eef2f6;
+  background-image:radial-gradient(55% 45% at 8% 0%,#dce6f4 0%,rgba(238,242,246,0) 70%),radial-gradient(45% 40% at 96% 12%,#e2eee8 0%,rgba(238,242,246,0) 70%),radial-gradient(55% 45% at 70% 100%,#e8e5f2 0%,rgba(238,242,246,0) 70%);
+}

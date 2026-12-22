@@ -1,0 +1,51 @@
+/* Runway extension popup. Values from design/DESIGN.md (sections 3.16, 3.31, 11); no new tokens.
+   Pattern: DESIGN.md 3.52 "Extension popup". */
+:root {
+  --backdrop:#eef2f6; --ink-deep:#0a1317; --ink:#1c1e21; --charcoal:#444950; --steel:#5d6c7b;
+  --hairline:#ced0d4; --hairline-soft:#dee3e9;
+  --primary:#0064e0; --primary-deep:#0457cb; --focus:#1876f2;
+  --warn:#e41e3f; --warn-text:#b3112e;
+  --info-tint:#e6f0fc; --attention-tint:#fdf1d6; --attention-text:#7a4f00;
+  --success-tint:#e7f5ea; --success-text:#1e6b31;
+  --font:-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+}
+body{margin:0;width:360px;font:16px/1.5 var(--font);letter-spacing:-.16px;color:var(--ink);-webkit-font-smoothing:antialiased}
+.app{box-sizing:border-box;padding:16px;display:flex;flex-direction:column;gap:12px;background-color:var(--backdrop);background-image:radial-gradient(55% 45% at 8% 0%,#dce6f4 0%,rgba(238,242,246,0) 70%),radial-gradient(45% 40% at 96% 12%,#e2eee8 0%,rgba(238,242,246,0) 70%),radial-gradient(55% 45% at 70% 100%,#e8e5f2 0%,rgba(238,242,246,0) 70%)}
+a{color:var(--primary);text-decoration:none} a:hover{color:var(--primary-deep)}
+[hidden]{display:none!important}
+.wordmark{display:flex;align-items:center;gap:8px;font-size:20px;font-weight:700;color:var(--ink-deep)}
+.glass{background:rgba(255,255,255,.64);-webkit-backdrop-filter:blur(28px) saturate(170%);backdrop-filter:blur(28px) saturate(170%);border:1px solid rgba(255,255,255,.75);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 0 0 1px rgba(10,19,23,.05),0 12px 32px -14px rgba(10,19,23,.14);border-radius:24px}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass{background:rgba(255,255,255,.92)}}
+.card{padding:20px;display:flex;flex-direction:column;gap:16px}
+.title{margin:0;font-size:22px;line-height:1.3;font-weight:600;letter-spacing:-.4px;color:var(--ink-deep)}
+.sub{margin:0;font-size:15px;color:var(--charcoal)}
+.meta{font-size:14px;color:var(--steel)}
+.stack{display:flex;flex-direction:column;gap:16px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:14px;font-weight:700;color:var(--ink-deep)}
+.input{box-sizing:border-box;height:44px;border-radius:8px;border:1px solid var(--hairline);padding:0 12px;font:16px var(--font);background:#fff;color:var(--ink)}
+.input[aria-invalid="true"]{border-color:var(--warn)}
+.input:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+.code{font-variant-numeric:tabular-nums;letter-spacing:.08em;text-transform:uppercase}
+.addresses summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--primary);min-height:44px;display:flex;align-items:center}
+.addresses summary:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:8px}
+.addresses[open] summary{margin-bottom:8px}
+.error{margin:0;font-size:14px;color:var(--warn-text)}
+.check{margin:-8px 0 0}
+.status{margin:0;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.actions{display:flex;align-items:center;gap:8px}
+.trust{margin:0;font-size:13px;color:var(--steel)}
+.pill{box-sizing:border-box;min-height:44px;padding:0 22px;border-radius:100px;font:700 14px var(--font);letter-spacing:-.14px;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;white-space:nowrap;text-decoration:none;transition:transform 120ms ease,background-color 160ms ease,border-color 160ms ease}
+.pill:active{transform:scale(.97)}
+.p-ink{background:var(--ink-deep);color:#fff;border:2px solid var(--ink-deep)} .p-ink:active{background:var(--charcoal);border-color:var(--charcoal)}
+.p-ghost{background:rgba(255,255,255,.55);color:var(--ink-deep);border:2px solid rgba(10,19,23,.12)} .p-ghost:hover{border-color:rgba(10,19,23,.26)}
+.p-link{background:transparent;color:var(--primary);border:2px solid transparent;padding:0 12px}
+.p-dis,.pill:disabled{background:var(--hairline-soft);color:var(--steel);border:2px solid var(--hairline-soft);cursor:default}
+.badge{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 11px;border-radius:100px;font:700 12px var(--font);white-space:nowrap}
+.badge img{width:12px;height:12px}
+.badge--info{background:var(--info-tint);color:var(--primary-deep)}
+.badge--neutral{background:rgba(10,19,23,.06);color:var(--charcoal)}
+.badge--attention{background:var(--attention-tint);color:var(--attention-text)}
+.badge--success{background:var(--success-tint);color:var(--success-text)}
+.pill:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

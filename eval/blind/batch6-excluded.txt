@@ -1,0 +1,6 @@
+Excluded from the batch 6 score BEFORE any run (decided Dec 5 from the two labelers' disagreement):
+ann-951 ann-953 ann-956 ann-958
+Reason: each is posted by a teaching assistant on the instructor's behalf. The writer labeled them act (the
+instructor asked for it); the independent labeler labeled them ask (the post is not from the instructor).
+CASES.md says the text "must come from the instructor", so the label is contested. They are still run, and
+their outcome is reported separately. The other 46 cases agree on decision and facts.

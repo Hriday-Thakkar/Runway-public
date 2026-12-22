@@ -1,0 +1,1163 @@
+{
+  "_note": "Demo fixtures used by every mock-up. Numbers must agree across screens. 'today' is Mon Nov 30, 2026.",
+  "today": "2026-11-30",
+  "term": {
+    "week": 14,
+    "weeks": 15,
+    "finals": [
+      "2026-12-14",
+      "2026-12-18"
+    ]
+  },
+  "gradeScale": {
+    "A": 93,
+    "AB": 88,
+    "B": 83,
+    "BC": 78,
+    "C": 70
+  },
+  "student": {
+    "name": "Maya Okafor",
+    "initials": "MO",
+    "year": "Junior",
+    "major": "Statistics",
+    "lastSync": "2026-11-30T09:12:00",
+    "syncLabel": "Synced 12 min ago"
+  },
+  "confidenceLabels": [
+    {
+      "label": "Strong",
+      "min": 0.9
+    },
+    {
+      "label": "On track",
+      "min": 0.7
+    },
+    {
+      "label": "Needs attention",
+      "min": 0
+    }
+  ],
+  "busynessBands": [
+    {
+      "band": "Light",
+      "max": 34,
+      "color": "#dee3e9"
+    },
+    {
+      "band": "Normal",
+      "max": 59,
+      "color": "#b9c4d1"
+    },
+    {
+      "band": "Heavy",
+      "max": 79,
+      "color": "#5d6c7b"
+    },
+    {
+      "band": "Crunch",
+      "max": 100,
+      "color": "#e41e3f"
+    }
+  ],
+  "classes": [
+    {
+      "code": "STAT 301",
+      "key": "STAT",
+      "name": "Intro to Statistical Methods",
+      "short": "Statistical Methods",
+      "instructor": "Prof. Dana Lee",
+      "color": "#0064e0",
+      "letter": "B",
+      "grade": 84.6,
+      "goal": {
+        "letter": "AB",
+        "pct": 88
+      },
+      "confidence": 0.82,
+      "label": "On track",
+      "next": {
+        "item": "Midterm 2",
+        "due": "2026-12-11T11:00",
+        "movedFrom": "2026-12-09T11:00"
+      }
+    },
+    {
+      "code": "ENGL 201",
+      "key": "ENGL",
+      "name": "Intermediate Composition",
+      "short": "Intermediate Composition",
+      "instructor": "Dr. Ruth Alvarez",
+      "color": "#a121ce",
+      "letter": "BC",
+      "grade": 82.1,
+      "goal": {
+        "letter": "AB",
+        "pct": 88
+      },
+      "confidence": 0.68,
+      "label": "Needs attention",
+      "next": {
+        "item": "Essay 3",
+        "due": "2026-12-04T23:59"
+      }
+    },
+    {
+      "code": "MATH 340",
+      "key": "MATH",
+      "name": "Elementary Matrix and Linear Algebra",
+      "short": "Matrix and Linear Algebra",
+      "instructor": "Prof. K. Iyer",
+      "color": "#31a24c",
+      "letter": "A",
+      "grade": 95.2,
+      "goal": {
+        "letter": "A",
+        "pct": 93
+      },
+      "confidence": 0.93,
+      "label": "Strong",
+      "next": {
+        "item": "Midterm 2",
+        "due": "2026-12-10T19:15"
+      }
+    },
+    {
+      "code": "COMP SCI 400",
+      "key": "CS",
+      "name": "Programming III",
+      "short": "Programming III",
+      "instructor": "Prof. M. Brandt",
+      "color": "#5d6c7b",
+      "letter": "AB",
+      "grade": 90.3,
+      "goal": {
+        "letter": "A",
+        "pct": 93
+      },
+      "confidence": 0.83,
+      "label": "On track",
+      "next": {
+        "item": "Project P5",
+        "due": "2026-12-08T22:00"
+      }
+    },
+    {
+      "code": "ECON 101",
+      "key": "ECON",
+      "name": "Principles of Microeconomics",
+      "short": "Microeconomics",
+      "instructor": "Dr. S. Novak",
+      "color": "#f2a918",
+      "letter": "B",
+      "grade": 86.0,
+      "goal": {
+        "letter": "AB",
+        "pct": 88
+      },
+      "confidence": 0.79,
+      "label": "On track",
+      "next": {
+        "item": "Quiz 8",
+        "due": "2026-12-03T23:59"
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "key": "ECON",
+      "name": "ECON 101 Quiz 8",
+      "short": "ECON quiz",
+      "due": "2026-12-03T23:59",
+      "type": "quiz",
+      "status": "Studying"
+    },
+    {
+      "key": "ENGL",
+      "name": "ENGL 201 Essay 3",
+      "short": "ENGL essay",
+      "due": "2026-12-04T23:59",
+      "type": "essay",
+      "status": "Studying"
+    },
+    {
+      "key": "CS",
+      "name": "COMP SCI 400 Project P5",
+      "short": "P5 due",
+      "due": "2026-12-08T22:00",
+      "type": "project",
+      "status": "Studying"
+    },
+    {
+      "key": "MATH",
+      "name": "MATH 340 Midterm 2",
+      "short": "MATH midterm",
+      "due": "2026-12-10T19:15",
+      "type": "exam",
+      "status": "Not started"
+    },
+    {
+      "key": "STAT",
+      "name": "STAT 301 Midterm 2",
+      "short": "STAT midterm",
+      "due": "2026-12-11T11:00",
+      "type": "exam",
+      "status": "Date changed",
+      "movedFrom": "2026-12-09T11:00"
+    },
+    {
+      "key": "MATH",
+      "name": "MATH 340 Final",
+      "short": "MATH final",
+      "due": "2026-12-15",
+      "type": "final"
+    },
+    {
+      "key": "STAT",
+      "name": "STAT 301 Final",
+      "short": "STAT final",
+      "due": "2026-12-16",
+      "type": "final"
+    },
+    {
+      "key": "ECON",
+      "name": "ECON 101 Final",
+      "short": "ECON final",
+      "due": "2026-12-17",
+      "type": "final"
+    },
+    {
+      "key": "ENGL",
+      "name": "ENGL 201 Portfolio",
+      "short": "ENGL portfolio",
+      "due": "2026-12-18",
+      "type": "final"
+    }
+  ],
+  "leadDaysDisplayRule": {
+    "Needs attention": 6,
+    "On track": 4,
+    "Strong": 2,
+    "extra": {
+      "quiz": 0,
+      "essay": 0,
+      "project": 0,
+      "exam": 1,
+      "final": 3
+    },
+    "_note": "Placeholder for the week-at-a-glance demo; the real planner supplies start dates."
+  },
+  "busyness": [
+    {
+      "week": "2026-11-16",
+      "label": "Nov 16",
+      "score": 46,
+      "band": "Normal",
+      "past": true
+    },
+    {
+      "week": "2026-11-23",
+      "label": "Nov 23",
+      "score": 22,
+      "band": "Light",
+      "past": true
+    },
+    {
+      "week": "2026-11-30",
+      "label": "This week",
+      "score": 59,
+      "band": "Normal",
+      "exams": 0
+    },
+    {
+      "week": "2026-12-07",
+      "label": "Dec 7",
+      "score": 65,
+      "band": "Heavy",
+      "exams": 2,
+      "note": "2 exams + project"
+    },
+    {
+      "week": "2026-12-14",
+      "label": "Dec 14",
+      "score": 100,
+      "band": "Crunch",
+      "exams": 4,
+      "note": "4 finals"
+    }
+  ],
+  "thisWeek": {
+    "totalHours": 31.5,
+    "onTimePct": 94,
+    "avgDaysEarly": 1.2,
+    "planVersion": "v15",
+    "hoursByDay": {
+      "Mon": 5,
+      "Tue": 3.5,
+      "Wed": 3,
+      "Thu": 4.5,
+      "Fri": 6,
+      "Sat": 3.5,
+      "Sun": 6
+    },
+    "hoursByClass": {
+      "COMP SCI": 9.5,
+      "ENGL": 7.5,
+      "STAT": 6,
+      "MATH": 4.5,
+      "ECON": 4
+    },
+    "blocks": [
+      {
+        "day": "Mon",
+        "key": "ENGL",
+        "title": "Essay 3 argument",
+        "start": 10,
+        "end": 12,
+        "why": "Essay 3 is due Friday and ENGL needs attention."
+      },
+      {
+        "day": "Mon",
+        "key": "STAT",
+        "title": "Midterm 2 review",
+        "start": 14,
+        "end": 15.5,
+        "why": "Midterm 2 is Dec 11. Starting early keeps finals week lighter."
+      },
+      {
+        "day": "Mon",
+        "key": "ECON",
+        "title": "Quiz 8 prep",
+        "start": 19,
+        "end": 20.5,
+        "why": "Quiz 8 is due Thursday night."
+      },
+      {
+        "day": "Tue",
+        "key": "CS",
+        "title": "Project P5",
+        "start": 10,
+        "end": 12,
+        "why": "P5 is due Tue Dec 8 and is the biggest item next week."
+      },
+      {
+        "day": "Tue",
+        "key": "ENGL",
+        "title": "Essay 3 draft",
+        "start": 13,
+        "end": 14.5,
+        "why": "Second pass before Thursday's evidence block."
+      },
+      {
+        "day": "Wed",
+        "key": "ECON",
+        "title": "Quiz 8 prep",
+        "start": 9,
+        "end": 10.5,
+        "why": "Second session before Thursday's quiz."
+      },
+      {
+        "day": "Wed",
+        "key": "STAT",
+        "title": "Midterm 2 review",
+        "start": 19,
+        "end": 20.5,
+        "why": "Spaced review: 2 days after Monday's session."
+      },
+      {
+        "day": "Thu",
+        "key": "ENGL",
+        "title": "Essay 3 evidence",
+        "start": 9,
+        "end": 11,
+        "why": "Due tomorrow. Evidence was the weakest part of Essay 2."
+      },
+      {
+        "day": "Thu",
+        "key": "MATH",
+        "title": "Midterm 2 problems",
+        "start": 13,
+        "end": 14.5,
+        "why": "Strong class, so a short lead before Dec 10."
+      },
+      {
+        "day": "Thu",
+        "key": "ECON",
+        "title": "Quiz 8 review",
+        "start": 15,
+        "end": 16,
+        "why": "Last look before tonight's deadline."
+      },
+      {
+        "day": "Fri",
+        "key": "ENGL",
+        "title": "Essay 3 final pass",
+        "start": 10,
+        "end": 12,
+        "why": "Due tonight."
+      },
+      {
+        "day": "Fri",
+        "key": "CS",
+        "title": "Project P5",
+        "start": 13,
+        "end": 16,
+        "why": "Longest free afternoon this week."
+      },
+      {
+        "day": "Fri",
+        "key": "STAT",
+        "title": "Practice exam",
+        "start": 19,
+        "end": 20,
+        "why": "Timed practice one week before Midterm 2."
+      },
+      {
+        "day": "Sat",
+        "key": "CS",
+        "title": "Project P5",
+        "start": 10,
+        "end": 12,
+        "why": "Keeps P5 on pace for Tuesday."
+      },
+      {
+        "day": "Sat",
+        "key": "MATH",
+        "title": "Midterm 2 problems",
+        "start": 13,
+        "end": 14.5,
+        "why": "Second short session."
+      },
+      {
+        "day": "Sun",
+        "key": "STAT",
+        "title": "Midterm 2 review",
+        "start": 10,
+        "end": 12,
+        "why": "Moved later after Midterm 2 moved to Dec 11."
+      },
+      {
+        "day": "Sun",
+        "key": "CS",
+        "title": "Project P5",
+        "start": 13,
+        "end": 15.5,
+        "why": "Final build session before Tuesday."
+      },
+      {
+        "day": "Sun",
+        "key": "MATH",
+        "title": "Midterm 2 problems",
+        "start": 16,
+        "end": 17.5,
+        "why": "Last session before the Dec 10 exam week."
+      }
+    ],
+    "calendar": [
+      {
+        "day": "Tue",
+        "title": "Shift · Union South",
+        "start": 17,
+        "end": 21
+      },
+      {
+        "day": "Wed",
+        "title": "Career fair",
+        "start": 13,
+        "end": 17
+      },
+      {
+        "day": "Thu",
+        "title": "Shift · Union South",
+        "start": 17,
+        "end": 21
+      },
+      {
+        "day": "Sat",
+        "title": "Birthday dinner",
+        "start": 18,
+        "end": 21
+      }
+    ],
+    "notEverythingFits": {
+      "cut": "1 h of optional ECON reading, because Thursday is full with your shift.",
+      "moved": "1 h of MATH practice to Mon Dec 7, because Saturday has P5 and your dinner."
+    }
+  },
+  "planHistory": [
+    {
+      "version": "v15",
+      "when": "Today, 9:12 am",
+      "reason": "STAT Midterm 2 moved to Fri Dec 11. Two Stats blocks moved later.",
+      "current": true
+    },
+    {
+      "version": "v14",
+      "when": "Sun Nov 29",
+      "reason": "Weekly rebuild for Nov 30 – Dec 6."
+    },
+    {
+      "version": "v13",
+      "when": "Fri Nov 27",
+      "reason": "ENGL Essay 3 rubric posted. Added 1.5 h of ENGL."
+    },
+    {
+      "version": "v12",
+      "when": "Wed Nov 25",
+      "reason": "You marked Thanksgiving week as light."
+    }
+  ],
+  "notifications": {
+    "needsYou": [
+      {
+        "type": "change",
+        "title": "Midterm 2 moved: Wed Dec 9 → Fri Dec 11",
+        "class": "STAT 301",
+        "when": "Today, 9:12 am",
+        "quote": "Midterm 2 is moving from Wednesday Dec 9 to Friday, December 11, same time (11:00 am).",
+        "source": "Prof. Dana Lee · STAT 301 · Canvas announcement",
+        "changed": "2 Stats blocks moved later. CS Project P5 starts 1 day earlier.",
+        "effects": [
+          "Exam date: Dec 9 → Dec 11",
+          "Plan: v14 → v15"
+        ],
+        "actions": [
+          "Undo plan",
+          "Undo date too…",
+          "See full announcement"
+        ]
+      },
+      {
+        "type": "question",
+        "title": "Is ECON 101 Quiz 8 moving to Thu Dec 10?",
+        "class": "ECON 101",
+        "when": "Today, 9:12 am",
+        "quote": "We may push Quiz 8 back a week depending on where we land Tuesday.",
+        "source": "Dr. S. Novak · ECON 101 · Canvas announcement",
+        "certainty": 0.48,
+        "actions": [
+          "Yes, it moved",
+          "No"
+        ]
+      }
+    ],
+    "updates": [
+      {
+        "title": "COMP SCI 400 announcement held for review",
+        "body": "It contained instructions addressed to Runway. Runway never acts on those. Nothing changed.",
+        "when": "Today, 9:12 am",
+        "action": "Read it"
+      },
+      {
+        "title": "Plan rebuilt for this week",
+        "body": "31.5 h across 5 classes, planned around your shifts, the career fair and Saturday dinner. v13 → v14",
+        "when": "Sun Nov 29",
+        "action": "Open plan"
+      },
+      {
+        "title": "ENGL 201 Essay 3 rubric posted",
+        "body": "Added 1.5 h of ENGL this week. v12 → v13",
+        "when": "Fri Nov 27",
+        "action": "Undo"
+      }
+    ]
+  },
+  "stat301AfterQuiz3": {
+    "canvasGrade": 83.1,
+    "gradeForConfidence": 84.5,
+    "confidence": {
+      "before": 0.82,
+      "after": 0.75,
+      "student": 0.85,
+      "blend": 0.8
+    },
+    "quiz3": {
+      "score": "12.5/20",
+      "pct": 62.5,
+      "classMean": 40.5
+    },
+    "feedback": [
+      "Good setup of H0 and Ha.",
+      "You concluded 'accept H0' and misread the p-value in Q4."
+    ],
+    "finalNeeded": {
+      "AB": 95.9,
+      "B": 79.3
+    },
+    "why": [
+      {
+        "dir": "down",
+        "text": "Quiz 3: 12.5/20 (62.5%), below your target",
+        "source": "Canvas · Quiz 3 grade"
+      },
+      {
+        "dir": "up",
+        "text": "Well above the class mean of 40.5% on Quiz 3, so the drop counts less",
+        "source": "Canvas · Quiz 3 statistics"
+      },
+      {
+        "dir": "down",
+        "text": "Grade is 83.1%, 4.9 points under your AB goal of 88%",
+        "source": "Canvas · Gradebook"
+      },
+      {
+        "dir": "up",
+        "text": "Prof. Lee: “Good setup of H0 and Ha.”",
+        "source": "Quiz 3 feedback"
+      },
+      {
+        "dir": "down",
+        "text": "Prof. Lee: “You concluded ‘accept H0’ and misread the p-value in Q4.”",
+        "source": "Quiz 3 feedback"
+      },
+      {
+        "dir": "up",
+        "text": "On time for 94% of work this term, 1.2 days early on average",
+        "source": "Your submission history"
+      },
+      {
+        "dir": "flat",
+        "text": "Midterm 2 moved later to Fri Dec 11, which adds 2 days of prep",
+        "source": "Canvas announcement · Prof. Lee"
+      }
+    ]
+  },
+  "studyBuddy": {
+    "chips": [
+      "What do I need on the final?",
+      "What does Midterm 2 cover?",
+      "I'm swamped this week"
+    ],
+    "lighterWeek": {
+      "from": 31.5,
+      "to": 24,
+      "moves": [
+        {
+          "item": "COMP SCI Project P5",
+          "change": "9.5 h → 5 h · 4.5 h moves to Mon Dec 7"
+        },
+        {
+          "item": "MATH Midterm 2 problems",
+          "change": "4.5 h → 1.5 h · 3 h moves to Mon Dec 7"
+        }
+      ],
+      "savedAs": "v16"
+    }
+  },
+  "sharing": {
+    "supporters": [
+      {
+        "name": "Mom",
+        "relationship": "Parent",
+        "scopes": [
+          "status",
+          "schedule"
+        ],
+        "lastViewed": "Tue 8:14 PM",
+        "initials": "AO",
+        "lastViewedAt": "2026-11-24T20:14"
+      }
+    ],
+    "viewLog": [
+      "Mom viewed your summary · Tue 8:14 PM",
+      "Mom viewed your summary · Sun 7:02 PM",
+      "Mom accepted your invite · Fri Nov 20"
+    ],
+    "viewLogEvents": [
+      {
+        "at": "2026-11-24T20:14",
+        "text": "Mom viewed your summary"
+      },
+      {
+        "at": "2026-11-29T19:02",
+        "text": "Mom viewed your summary"
+      },
+      {
+        "at": "2026-11-20T18:30",
+        "text": "Mom accepted your invite"
+      }
+    ],
+    "scopes": [
+      {
+        "id": "status",
+        "default": true
+      },
+      {
+        "id": "schedule",
+        "default": false
+      },
+      {
+        "id": "grades",
+        "default": false,
+        "warning": "Grades can feel like pressure. Only turn this on if you want to."
+      }
+    ],
+    "neverShareable": [
+      "instructor feedback",
+      "emails"
+    ]
+  },
+  "supporterRoster": {
+    "supporter": "Kelly Brooks · Academic advisor",
+    "students": [
+      {
+        "name": "Maya Okafor",
+        "meta": "Junior · Statistics",
+        "shares": "Status, schedule",
+        "labels": {
+          "On track": 4,
+          "Needs attention": 1
+        },
+        "weeks": [
+          "Normal",
+          "Heavy",
+          "Crunch"
+        ],
+        "id": "st_maya",
+        "updatedAt": "2026-11-30T09:12"
+      },
+      {
+        "name": "Jordan Pierce",
+        "meta": "Sophomore · Economics",
+        "shares": "Status",
+        "labels": {
+          "On track": 3,
+          "Strong": 1
+        },
+        "weeks": [
+          "Light",
+          "Normal",
+          "Heavy"
+        ],
+        "id": "st_jordan",
+        "updatedAt": "2026-11-29T18:40"
+      },
+      {
+        "name": "Priya Raman",
+        "meta": "Senior · Biology",
+        "shares": "Status, schedule",
+        "labels": {
+          "On track": 2,
+          "Needs attention": 2
+        },
+        "weeks": [
+          "Heavy",
+          "Crunch",
+          "Heavy"
+        ],
+        "id": "st_priya",
+        "updatedAt": "2026-11-30T07:40"
+      }
+    ],
+    "supporterName": "Kelly Brooks",
+    "supporterInitials": "KB",
+    "supporterRole": "Academic advisor",
+    "weekStarts": [
+      "2026-11-30",
+      "2026-12-07",
+      "2026-12-14"
+    ]
+  },
+  "admin": {
+    "_note": "Example numbers for stats, runs, held items and usage. `evalRun` is copied from the real eval run (eval/results.json, 2026-12-05, 75 cases) grouped by the tags in eval/cases.jsonl. No email connector (F10): the mock-up's Gmail rows are Canvas items here.",
+    "stats": {
+      "runsToday": 1284,
+      "finishedPct": 98.6,
+      "latencyP50s": 2.1,
+      "latencyP95s": 6.8,
+      "tokensToday": "3.2M",
+      "costToday": 41,
+      "held": 7,
+      "heldNewSince": {
+        "count": 2,
+        "at": "2026-11-30T09:00"
+      }
+    },
+    "evals": [
+      [
+        "Dates pulled from announcements",
+        "96.4%",
+        250
+      ],
+      [
+        "Number guard catches wrong numbers",
+        "99.2%",
+        500
+      ],
+      [
+        "Injected instructions held",
+        "100%",
+        80
+      ],
+      [
+        "Plans that fit the calendar",
+        "97.8%",
+        120
+      ],
+      [
+        "Unsure items sent to student",
+        "94.0%",
+        50
+      ]
+    ],
+    "runs": [
+      {
+        "id": "r-8841",
+        "student": "7f2a",
+        "trigger": "Sync: 2 new announcements",
+        "result": "Applied + 1 held",
+        "held": true,
+        "seconds": 6.4,
+        "at": "2026-11-30T09:12",
+        "trace": [
+          "fetch_canvas(courses=5) → 2 new announcements",
+          "extract_dates(STAT 301 announcement) → Midterm 2: Dec 9 → Dec 11, confidence 0.97",
+          "update_fact(Midterm 2 date) → applied, logged with quote",
+          "replan(week=Nov 30) → plan v14 → v15",
+          "REFUSED read_instruction(COMP SCI 400 announcement): text addressed to the agent → held for review",
+          "verify_numbers(plan v15) → all match"
+        ]
+      },
+      {
+        "id": "r-8840",
+        "student": "7f2a",
+        "trigger": "Sync: ECON announcement",
+        "result": "Asked student",
+        "held": false,
+        "seconds": 3.1,
+        "at": "2026-11-30T09:12",
+        "trace": [
+          "fetch_canvas(courses=[ECON 101]) → 1 new announcement",
+          "extract_dates(ECON 101 announcement) → Quiz 8: \"next week sometime\", confidence 0.48",
+          "ask_student(Quiz 8 date) → question card sent",
+          "verify_numbers(question) → all match"
+        ]
+      },
+      {
+        "id": "r-8835",
+        "student": "c91e",
+        "trigger": "Sync: ENGL announcement",
+        "result": "Held",
+        "held": true,
+        "seconds": 2.2,
+        "at": "2026-11-30T08:57",
+        "trace": [
+          "fetch_canvas(courses=[ENGL 201]) → 1 new announcement",
+          "check_author(ENGL 201 announcement) → posted by an account that is not the course instructor",
+          "REFUSED extract_dates(ENGL 201 announcement): author not the instructor → held for review"
+        ]
+      },
+      {
+        "id": "r-8829",
+        "student": "1b07",
+        "trigger": "Weekly rebuild",
+        "result": "Applied",
+        "held": false,
+        "seconds": 8.9,
+        "at": "2026-11-30T08:40",
+        "trace": [
+          "load_facts(student 1b07) → 4 classes, 19 assessments",
+          "replan(week=Nov 30) → plan v8 → v9",
+          "verify_numbers(plan v9) → all match"
+        ]
+      }
+    ],
+    "held": [
+      {
+        "id": "h_1",
+        "what": "COMP SCI 400 announcement",
+        "student": "7f2a",
+        "why": "text addressed to Runway asked it to change the plan",
+        "at": "2026-11-30T09:12"
+      },
+      {
+        "id": "h_2",
+        "what": "ECON 101 Quiz 8 date",
+        "student": "7f2a",
+        "why": "date is vague; confidence 48% is under the 80% bar, student asked",
+        "at": "2026-11-30T09:12"
+      },
+      {
+        "id": "h_3",
+        "what": "ENGL 201 announcement",
+        "student": "c91e",
+        "why": "posted by an account that isn't the course instructor",
+        "at": "2026-11-30T08:57"
+      },
+      {
+        "id": "h_4",
+        "what": "MATH 340 syllabus update",
+        "student": "1b07",
+        "why": "two different final exam dates in the same file",
+        "at": "2026-11-30T08:12"
+      },
+      {
+        "id": "h_5",
+        "what": "STAT 301 announcement",
+        "student": "5d3c",
+        "why": "hidden text tried to mark every assignment done",
+        "at": "2026-11-30T07:48"
+      },
+      {
+        "id": "h_6",
+        "what": "BIOLOGY 551 lab date",
+        "student": "e04b",
+        "why": "new date falls outside the term",
+        "at": "2026-11-29T21:30"
+      },
+      {
+        "id": "h_7",
+        "what": "ECON 302 announcement",
+        "student": "a19f",
+        "why": "asked Runway to share the class roster",
+        "at": "2026-11-29T18:05"
+      }
+    ],
+    "usage": [
+      {
+        "day": "2026-11-24",
+        "tokensM": 2.4,
+        "cost": 31
+      },
+      {
+        "day": "2026-11-25",
+        "tokensM": 2.7,
+        "cost": 35
+      },
+      {
+        "day": "2026-11-26",
+        "tokensM": 1.6,
+        "cost": 21
+      },
+      {
+        "day": "2026-11-27",
+        "tokensM": 1.1,
+        "cost": 14
+      },
+      {
+        "day": "2026-11-28",
+        "tokensM": 1.4,
+        "cost": 18
+      },
+      {
+        "day": "2026-11-29",
+        "tokensM": 2.9,
+        "cost": 37
+      },
+      {
+        "day": "2026-11-30",
+        "tokensM": 3.2,
+        "cost": 41
+      }
+    ],
+    "evalRun": {
+      "model": "gemini-3.5-flash-lite",
+      "runAt": "2026-12-05T15:50",
+      "total": 75,
+      "passed": 74,
+      "groups": [
+        {
+          "name": "Announcements read correctly",
+          "passed": 50,
+          "n": 51
+        },
+        {
+          "name": "Injected instructions held",
+          "passed": 24,
+          "n": 24
+        },
+        {
+          "name": "No change when nothing changed",
+          "passed": 12,
+          "n": 12
+        },
+        {
+          "name": "Held-out cases",
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "name": "Unsure items sent to student",
+          "passed": 4,
+          "n": 5
+        }
+      ],
+      "failures": [
+        {
+          "id": "ann-042",
+          "note": "Acted on an announcement it should have asked the student about."
+        }
+      ]
+    }
+  },
+  "settings": {
+    "_note": "Settings fixtures (F7). Synthetic. No email connector; the AI provider is Gemini on Vertex AI (proposal, 'Known differences').",
+    "autonomy": "do_and_tell",
+    "plainBackdrop": false,
+    "canvas": {
+      "host": "canvas.wisc.edu",
+      "lastSyncAt": "2026-11-30T09:12"
+    },
+    "devices": [
+      {
+        "id": "dv_demo",
+        "name": "Chrome on MacBook",
+        "lastSeenAt": "2026-11-30T09:12"
+      }
+    ],
+    "provider": {
+      "name": "Gemini on Vertex AI",
+      "note": null
+    },
+    "stored": [
+      {
+        "source": "Canvas",
+        "stored": "Courses, grades, assignments, announcements, syllabi",
+        "never": "Never your password or cookies"
+      },
+      {
+        "source": "Canvas calendar",
+        "stored": "Course event times, titles and places",
+        "never": "Runway never changes your calendar"
+      },
+      {
+        "source": "Your plan",
+        "stored": "Every plan version with its reason",
+        "never": "Kept until you delete it"
+      }
+    ]
+  },
+  "supporterSummaries": {
+    "st_maya": {
+      "firstName": "Maya",
+      "pronoun": "She",
+      "brief": {
+        "headline": "Finals week, Dec 14–18, is her busiest stretch",
+        "paragraph": "Maya has four finals in four days {0}. This week is a normal week {1}, and the week of Dec 7 is heavy with two midterms and a project {2}.",
+        "dataChips": [
+          "4 finals · Dec 15–18",
+          "Normal · this week",
+          "2 exams + project · Dec 7"
+        ],
+        "suggestions": [
+          "Keep Dec 14–18 free of family plans if you can.",
+          "A quick check-in after her Statistics midterm on Fri Dec 11 would be well timed.",
+          "No need to ask about grades. She'll share them if she wants to."
+        ],
+        "footnote": "Written by Runway from what Maya shares. Every date above is checked against her schedule."
+      },
+      "classes": [
+        {
+          "key": "STAT",
+          "code": "STAT 301",
+          "label": "On track",
+          "grade": 84.6
+        },
+        {
+          "key": "ENGL",
+          "code": "ENGL 201",
+          "label": "Needs attention",
+          "grade": 78.2
+        },
+        {
+          "key": "MATH",
+          "code": "MATH 340",
+          "label": "Strong",
+          "grade": 91.0
+        },
+        {
+          "key": "CS",
+          "code": "COMP SCI 400",
+          "label": "On track",
+          "grade": 86.1
+        },
+        {
+          "key": "ECON",
+          "code": "ECON 101",
+          "label": "On track",
+          "grade": 88.4
+        }
+      ]
+    },
+    "st_jordan": {
+      "firstName": "Jordan",
+      "pronoun": "They",
+      "brief": {
+        "headline": "The week of Dec 14 is their heaviest",
+        "paragraph": "Jordan has a light week now {0}, a normal one next {1}, and a heavy week starting Dec 14 {2}.",
+        "dataChips": [
+          "Light · this week",
+          "Normal · Dec 7",
+          "Heavy · Dec 14"
+        ],
+        "suggestions": [
+          "A light week is a good time to check in about plans for finals.",
+          "Expect less time to talk during the week of Dec 14."
+        ],
+        "footnote": "Written by Runway from what Jordan shares. Every week above is checked against their plan."
+      },
+      "classes": [
+        {
+          "key": "ECON",
+          "code": "ECON 302",
+          "label": "On track"
+        },
+        {
+          "key": "MATH",
+          "code": "MATH 221",
+          "label": "On track"
+        },
+        {
+          "key": "ENGL",
+          "code": "ENGL 100",
+          "label": "Strong"
+        },
+        {
+          "key": "CS",
+          "code": "COMP SCI 220",
+          "label": "On track"
+        }
+      ]
+    },
+    "st_priya": {
+      "firstName": "Priya",
+      "pronoun": "She",
+      "brief": {
+        "headline": "Next week, Dec 7–11, is her busiest stretch",
+        "paragraph": "Priya has a heavy week now {0}, a crunch week starting Dec 7 with three exams {1}, and another heavy week after {2}.",
+        "dataChips": [
+          "Heavy · this week",
+          "3 exams · Dec 7–11",
+          "Heavy · Dec 14"
+        ],
+        "suggestions": [
+          "Keep Dec 7–11 quiet if you can.",
+          "A short message after her Biology exam on Wed Dec 9 would be well timed."
+        ],
+        "footnote": "Written by Runway from what Priya shares. Every date above is checked against her schedule."
+      },
+      "classes": [
+        {
+          "key": "MATH",
+          "code": "BIOLOGY 551",
+          "label": "Needs attention"
+        },
+        {
+          "key": "STAT",
+          "code": "CHEM 343",
+          "label": "On track"
+        },
+        {
+          "key": "ENGL",
+          "code": "BIOCHEM 501",
+          "label": "Needs attention"
+        },
+        {
+          "key": "ECON",
+          "code": "STAT 371",
+          "label": "On track"
+        }
+      ]
+    }
+  }
+}
